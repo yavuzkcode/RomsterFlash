@@ -8,6 +8,35 @@
 
 > **English & Türkçe** | Windows 10 / 11 (x64) | Self-Contained (.NET 10 bundled) | Apple Liquid Glass UI (6 Layered Atmospheres)
 
+<p align="center">
+  <img src="docs/screenshot-fastboot.jpg" alt="Romster Flash — Fastboot Pipeline & Quick Mode Switch" width="880" />
+</p>
+
+## 🖼️ Screenshots
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshot-wizard.jpg" alt="Guided Easy Mode Wizard" /><br/>
+      <sub><strong>Guided Wizard (Easy Mode)</strong> — 3-step beginner-safe flashing</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshot-catalog.jpg" alt="Official ROM Catalog — Molten Amber" /><br/>
+      <sub><strong>Official Xiaomi / HyperOS Catalog</strong> — Molten Amber Liquid Glass</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshot-fastboot.jpg" alt="Fastboot ROM & Quick Mode Switch" /><br/>
+      <sub><strong>Fastboot ROM Studio</strong> — Pre-Flight Checks &amp; 1-Click Quick Mode Switch</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshot-settings.jpg" alt="Liquid Glass Atmospheres & Engine Health" /><br/>
+      <sub><strong>6 Liquid Glass Atmospheres</strong> — Deep refraction palettes &amp; Engine Health</sub>
+    </td>
+  </tr>
+</table>
+
 > [!WARNING]
 > **Beta / Experimental Release — Use at Your Own Risk:**
 > Romster Flash is currently in active testing/beta stage. Flashing firmware, bootloaders, or system partitions always carries inherent risk (including data loss or bricking). **Always back up your important data before flashing.** By downloading or using this software, you accept full responsibility for any outcome — the developer cannot be held liable for bricked devices, dead SD cards, or lost data.
@@ -36,7 +65,7 @@ Unlike legacy flash utilities that are easy to misconfigure, Romster Flash adapt
 
 ## 📦 Download & Installation
 
-Download **`RomsterFlash_Setup_v1.0.1.exe`** from **[Releases](../../releases/latest)** and run the Windows setup wizard:
+Download **`RomsterFlash_Setup_v1.0.2.exe`** from **[Releases](../../releases/latest)** and run the Windows setup wizard:
 
 - Creates Start Menu & optional Desktop shortcuts and a clean Add/Remove Programs uninstaller.
 - Stores your downloaded/extracted ROMs and backups in `Documents\Romster Flash` (preserved across upgrades and uninstalls).
@@ -54,7 +83,7 @@ Because Romster Flash is an independent free utility without a paid EV Code Sign
 
 - You can verify the integrity of your download against **`SHA256SUMS.txt`** on the Releases page:
   ```powershell
-  Get-FileHash .\RomsterFlash_Setup_v1.0.1.exe -Algorithm SHA256
+  Get-FileHash .\RomsterFlash_Setup_v1.0.2.exe -Algorithm SHA256
   ```
 - Click **More info → Run anyway** to proceed.
 

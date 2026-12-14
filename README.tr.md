@@ -8,6 +8,35 @@
 
 > **Türkçe & English** | Windows 10 / 11 (x64) | Sıfır dış bağımlılık (.NET 10 gömülü) | Apple Liquid Glass (6 Derinlikli Atmosfer)
 
+<p align="center">
+  <img src="docs/screenshot-fastboot.jpg" alt="Romster Flash — Fastboot ROM & Hızlı Mod Geçişi" width="880" />
+</p>
+
+## 🖼️ Ekran Görüntüleri
+
+<table>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshot-wizard.jpg" alt="Başlangıç Sihirbazı (Kolay Mod)" /><br/>
+      <sub><strong>Başlangıç Sihirbazı (Kolay Mod)</strong> — 3 adımda güvenli ROM yükleme</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshot-catalog.jpg" alt="Resmi ROM Katalogu — Volkanik Kehribar" /><br/>
+      <sub><strong>Resmi Xiaomi / HyperOS Katalogu</strong> — Volkanik Kehribar Liquid Glass</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="50%">
+      <img src="docs/screenshot-fastboot.jpg" alt="Fastboot ROM & Hızlı Mod Geçişi" /><br/>
+      <sub><strong>Fastboot ROM Stüdyosu</strong> — Flaş Öncesi Kontrol &amp; Tek Tık Hızlı Mod Geçişi</sub>
+    </td>
+    <td align="center" width="50%">
+      <img src="docs/screenshot-settings.jpg" alt="Liquid Glass Atmosferleri & Motor Durumu" /><br/>
+      <sub><strong>6 Liquid Glass Atmosferi</strong> — Derinlikli ışık paletleri &amp; Yerleşik Motor Durumu</sub>
+    </td>
+  </tr>
+</table>
+
 > [!WARNING]
 > **Deneme (Beta) Sürümü — Tüm Sorumluluk Kullanıcıya Aittir:**
 > Romster Flash şu anda aktif geliştirme ve test (beta) aşamasındadır. ROM, bootloader veya sistem bölümü flaşlamak doğası gereği her zaman risk taşır (veri kaybı veya cihazın açılmaması / brick dahil). **İşlem öncesinde mutlaka önemli verilerinizi yedekleyin.** Bu yazılımı indirerek ve kullanarak doğabilecek tüm sonuçların sorumluluğunu kabul etmiş olursunuz; geliştirici olası cihaz arızaları veya veri kayıplarından sorumlu tutulamaz.
@@ -36,7 +65,7 @@ Standart karmaşık flaş araçlarının aksine Romster Flash deneyiminize göre
 
 ## 📦 İndirme & Kurulum
 
-**[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.0.1.exe`** dosyasını indirip kurulum sihirbazını çalıştırın:
+**[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.0.2.exe`** dosyasını indirip kurulum sihirbazını çalıştırın:
 
 - Başlat Menüsü + isteğe bağlı Masaüstü kısayolu ve Windows *Program Ekle/Kaldır* desteği oluşturur.
 - İndirdiğiniz/çıkardığınız ROM'lar ve yedekler `Belgeler\Romster Flash` klasöründe saklanır (güncelleme veya kaldırmada silinmez).
@@ -54,7 +83,7 @@ Bağımsız geliştirilen ve ücretli dijital imza (EV Code Signing) sertifikas�
 
 - İndirdiğiniz dosyanın orijinalliğini Releases sayfasındaki **`SHA256SUMS.txt`** dosyasıyla doğrulayabilirsiniz:
   ```powershell
-  Get-FileHash .\RomsterFlash_Setup_v1.0.1.exe -Algorithm SHA256
+  Get-FileHash .\RomsterFlash_Setup_v1.0.2.exe -Algorithm SHA256
   ```
 - Devam etmek için uyarı penceresinde **Ek bilgi → Yine de çalıştır** seçeneğini kullanın.
 
