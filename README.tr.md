@@ -8,6 +8,10 @@
 
 > **Türkçe & English** | Windows 10 / 11 (x64) | Sıfır dış bağımlılık (.NET 10 gömülü) | Apple Liquid Glass (6 Derinlikli Atmosfer)
 
+> [!WARNING]
+> **Deneme (Beta) Sürümü — Tüm Sorumluluk Kullanıcıya Aittir:**
+> Romster Flash şu anda aktif geliştirme ve test (beta) aşamasındadır. ROM, bootloader veya sistem bölümü flaşlamak doğası gereği her zaman risk taşır (veri kaybı veya cihazın açılmaması / brick dahil). **İşlem öncesinde mutlaka önemli verilerinizi yedekleyin.** Bu yazılımı indirerek ve kullanarak doğabilecek tüm sonuçların sorumluluğunu kabul etmiş olursunuz; geliştirici olası cihaz arızaları veya veri kayıplarından sorumlu tutulamaz.
+
 ---
 
 ## ✨ Neden Romster Flash?
@@ -32,12 +36,10 @@ Standart karmaşık flaş araçlarının aksine Romster Flash deneyiminize göre
 
 ## 📦 İndirme & Kurulum
 
-**[Releases](../../releases/latest)** sayfasından ihtiyacınıza uygun paketi indirin:
+**[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.0.1.exe`** dosyasını indirip kurulum sihirbazını çalıştırın:
 
-| Paket | Kimler İçin? | Veriler Nerede Tutulur? |
-|---|---|---|
-| **`RomsterFlash_Setup_v1.0.1.exe`** | Normal Windows kurulumu (Başlat Menüsü + Masaüstü kısayolu + Program Ekle/Kaldır) | ROM & Yedekler: `Belgeler\Romster Flash` (güncellemede silinmez) |
-| **`RomsterFlash_v1.0.1_Portable.zip`** | Kurulumsuz, USB bellekte veya tek klasörde taşımak isteyenler | Her şey uygulama klasöründe (`Downloads`, `ExtractedRoms`, `Backups`) |
+- Başlat Menüsü + isteğe bağlı Masaüstü kısayolu ve Windows *Program Ekle/Kaldır* desteği oluşturur.
+- İndirdiğiniz/çıkardığınız ROM'lar ve yedekler `Belgeler\Romster Flash` klasöründe saklanır (güncelleme veya kaldırmada silinmez).
 
 ### Gereksinimler
 - Windows 10 veya Windows 11 (64-bit)

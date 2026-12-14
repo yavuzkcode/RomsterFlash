@@ -8,6 +8,10 @@
 
 > **English & Türkçe** | Windows 10 / 11 (x64) | Self-Contained (.NET 10 bundled) | Apple Liquid Glass UI (6 Layered Atmospheres)
 
+> [!WARNING]
+> **Beta / Experimental Release — Use at Your Own Risk:**
+> Romster Flash is currently in active testing/beta stage. Flashing firmware, bootloaders, or system partitions always carries inherent risk (including data loss or bricking). **Always back up your important data before flashing.** By downloading or using this software, you accept full responsibility for any outcome — the developer cannot be held liable for bricked devices, dead SD cards, or lost data.
+
 ---
 
 ## ✨ Why Romster Flash?
@@ -32,12 +36,10 @@ Unlike legacy flash utilities that are easy to misconfigure, Romster Flash adapt
 
 ## 📦 Download & Installation
 
-Grab the package that fits your workflow from **[Releases](../../releases/latest)**:
+Download **`RomsterFlash_Setup_v1.0.1.exe`** from **[Releases](../../releases/latest)** and run the Windows setup wizard:
 
-| Package | Best For | Where Data Is Stored |
-|---|---|---|
-| **`RomsterFlash_Setup_v1.0.1.exe`** | Standard Windows installation (Start Menu + Desktop shortcut + Add/Remove Programs uninstaller) | ROMs & Backups: `Documents\Romster Flash` (preserved across upgrades) |
-| **`RomsterFlash_v1.0.1_Portable.zip`** | No-install / USB stick usage | Everything stays beside `RomsterFlash.exe` (`Downloads`, `ExtractedRoms`, `Backups`) |
+- Creates Start Menu & optional Desktop shortcuts and a clean Add/Remove Programs uninstaller.
+- Stores your downloaded/extracted ROMs and backups in `Documents\Romster Flash` (preserved across upgrades and uninstalls).
 
 ### Requirements
 - Windows 10 or Windows 11 (64-bit)
