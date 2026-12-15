@@ -52,20 +52,22 @@ Unlike legacy flash utilities that are easy to misconfigure, Romster Flash adapt
   - Hides `Clean All & Lock` by default to prevent accidental region-lock bricks.
   - Automatically runs pre-flight checks for wrong codename, locked bootloader, and missing ROM files. **Anti-Rollback (ARB)** risk is clearly surfaced with an explicit confirmation modal, leaving the final decision to the user.
 - **🔧 Expert Mode:**
-  - **Fastboot ROM:** Flash official `.tgz` archives or extracted ROM folders (`Clean All`, `Save User Data`, `Clean All & Lock`, raw `.bat` compatibility mode, byte-weighted progress + live `sparse` chunk tracking for `super.img`).
+  - **Fastboot ROM & Modem Rescue:** Flash official `.tgz` archives or extracted ROM folders (`Clean All`, `Save User Data`, `Clean All & Lock`, raw `.bat` compatibility mode, **China (`CN`) hardware auto-detection** with cross-region relock brick guard & **Preserve China Modem** skip option, plus 1-click **No Signal / Smart Modem Rescue** streaming `.tgz` extractor that repairs cross-region baseband without wiping data).
   - **Single Image & Queue:** Queue individual partitions (`boot`, `init_boot`, `vendor_boot`, `recovery`, `modemfirmware`, `modem`, `vbmeta` with `--disable-verity` / `--disable-verification`) with full A/B slot control.
-  - **Custom ROM & ADB Sideload:** Flash or temporarily boot (`fastboot boot`) TWRP / OrangeFox / AOSP Recovery, then sideload crDroid, LineageOS, GApps, or Magisk `.zip` packages with live progress or push directly to `/sdcard/`.
+  - **Dedicated Xiaomi.eu Studio (MIUI 10–14 & HyperOS 1–3):** Live SourceForge Xiaomi.eu catalog with smart codename alias matching (`vili` ↔ `XM11TPro`, `alioth` ↔ `HMK40_POCOF3`, etc.), 8x Turbo download + automatic MD5 check, streaming `.zip` extraction, multi-codename validation (`marble, marblein` / `tapas, topaz`), split `super.img.0..12` support, and a built-in visual installation guide (`Fastboot` vs `Hybrid` vs `TWRP`).
+  - **Rootless ADB & FCM Studio (App Freezer / Quiet Mode + China ROM Push Fix):** Safely freeze (`pm disable-user`) or quiet (`pm suspend` + `AppOps`) ad/bloat packages with a 24-package Bootloop Shield (100% reversible, Android 17 / HyperOS 4 aware), plus a 1-click rootless **China ROM FCM Notification Fix** (Doze whitelist, AppOps background/WakeLock allow, `ACTIVE` standby bucket, and direct phone Autostart launcher).
+  - **Custom ROM, Official TWRP / OrangeFox Auto-Finder & ADB Sideload:** Automatically find and download official **OrangeFox** (with automatic `recovery.img` extraction & MD5 check) or **TWRP** for your connected device, flash or safely temp-boot (`fastboot boot`), then sideload crDroid, LineageOS, GApps, or Magisk `.zip` packages with live progress or push directly to `/sdcard/`.
   - **Official ROM Catalog & 8x Turbo Downloader:** Auto-match your connected device codename (ADB, Recovery, or Fastboot) to browse **Latest Releases** and the **Full Historical Archive** for HyperOS & MIUI, download via **8-connection parallel resume**, verify **MD5 integrity**, and extract `.tgz` archives with live `GB / MB/s` streaming progress.
   - **Auto-Surfacing Qualcomm EDL (9008) & MediaTek (MTK):** Keeps the top bar clean during everyday Fastboot/ADB work and automatically reveals & opens the EDL or MTK workspace the instant a 9008 or VCOM/BROM device connects.
   - **Romster Backup Hub:** 100% compatible with the **Romster Mobile** Android companion app — filtered `apps.json` export/compare, Split-APK pull & batch install, and encrypted `.romster` (PBKDF2-HMAC-SHA256 + AES-256-GCM + SHA-256) archive sync & verification.
-  - **USB Driver Manager:** One-click signed driver installer for Google/Xiaomi Android WinUSB and Qualcomm 9008, with automatic detection of native Windows 10/11 MTP & RNDIS drivers.
-  - **6 Dimensional Liquid Glass Atmospheres:** Deep Ocean, Aurora Emerald, Cosmic Amethyst, Molten Amber, Ruby Rose, and Titanium Frost (Dark & Light themes, `Ctrl+K` Command Palette).
+  - **USB Driver Manager & Up-to-Date Engine:** One-click signed driver installer for Google/Xiaomi Android WinUSB and Qualcomm 9008 (with native Windows 10/11 MTP/RNDIS detection), bundled **Google Platform-Tools 37.0.3 (`adb 1.0.41` & `fastboot`)**, and an **in-app GitHub Release Update Checker** with automatic SHA-256 verification.
+  - **6 Dimensional Liquid Glass Atmospheres:** Deep Ocean, Aurora Emerald, Cosmic Amethyst, Molten Amber, Ruby Rose, and Titanium Frost (Fluent Light & Dark themes, iOS prismatic tab rim with lens-glare glint, `Ctrl+K` Command Palette).
 
 ---
 
 ## 📦 Download & Installation
 
-Download **`RomsterFlash_Setup_v1.0.2.exe`** from **[Releases](../../releases/latest)** and run the Windows setup wizard:
+Download **`RomsterFlash_Setup_v1.0.9.exe`** from **[Releases](../../releases/latest)** and run the Windows setup wizard:
 
 - Creates Start Menu & optional Desktop shortcuts and a clean Add/Remove Programs uninstaller.
 - Stores your downloaded/extracted ROMs and backups in `Documents\Romster Flash` (preserved across upgrades and uninstalls).
@@ -81,9 +83,9 @@ Download **`RomsterFlash_Setup_v1.0.2.exe`** from **[Releases](../../releases/la
 
 Because Romster Flash is an independent free utility without a paid EV Code Signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first launch.
 
-- You can verify the integrity of your download against **`SHA256SUMS.txt`** on the Releases page:
+- You can verify the integrity of your download against **`SHA256SUMS.txt`** and the public **[VirusTotal scan report (0/64 Clean)](https://www.virustotal.com/gui/file/5d823ac0a968b0d79772db6b36d960952ff376dbbf4217ccd6f5f113f5dfc970)** on the Releases page:
   ```powershell
-  Get-FileHash .\RomsterFlash_Setup_v1.0.2.exe -Algorithm SHA256
+  Get-FileHash .\RomsterFlash_Setup_v1.0.9.exe -Algorithm SHA256
   ```
 - Click **More info → Run anyway** to proceed.
 

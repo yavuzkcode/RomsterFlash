@@ -52,20 +52,22 @@ Standart karmaşık flaş araçlarının aksine Romster Flash deneyiminize göre
   - Yanlışlıkla bootloader kilitleyerek cihazı brick etme riskini önlemek için `Clean All & Lock` gizlenir.
   - Yanlış codename, kilitli bootloader ve eksik dosya kontrolleri otomatik yapılır; **Anti-Rollback (ARB)** riski net uyarıyla gösterilip karar kullanıcıya bırakılır.
 - **🔧 Uzman Modu:**
-  - **Fastboot ROM:** Resmi `.tgz` ve çıkarılmış ROM klasörü flaşlama (`Clean All`, `Save User Data`, `Clean All & Lock`, ham `.bat` uyumlu mod, dosya boyutu ağırlıklı + canlı `sparse` parça ilerlemesi).
+  - **Fastboot ROM & Şebeke / Modem Onarımı:** Resmi `.tgz` ve çıkarılmış ROM klasörü flaşlama (`Clean All`, `Save User Data`, `Clean All & Lock`, ham `.bat` uyumlu mod, **Çin (`CN`) donanım algılama** + belirgin bölge uyarı bandı & **Çin Modemini Koru** seçeneği, ayrıca **Şebekem Gitti (Modem Onar)** akıllı akış çekici ile veri silmeden orijinal donanım modemini geri yükleme).
   - **Tekil İmaj & Kuyruk:** `boot`, `init_boot`, `vendor_boot`, `recovery`, `modemfirmware`, `modem`, `vbmeta` (`--disable-verity` / `--disable-verification`) gibi tekil bölümleri A/B slot seçimiyle kuyruk halinde flaşlama.
-  - **Custom ROM & Sideload:** TWRP / OrangeFox / AOSP Recovery kurma veya geçici başlatma (`fastboot boot`), ardından crDroid / LineageOS / GApps / Magisk `.zip` paketlerini canlı yüzdeli **ADB Sideload** veya `/sdcard/` gönderimiyle yükleme.
+  - **Özel Xiaomi.eu Stüdyosu (MIUI 10–14 & HyperOS 1–3):** Canlı SourceForge kataloğu, otomatik codename eşleme (`vili` ↔ `XM11TPro`, `alioth` ↔ `HMK40_POCOF3` vb.), 8x Turbo indirme + resmi MD5 doğrulama, hızlı `.zip` çıkarıcı, çoklu-codename kontrolü (`marble, marblein` / `tapas, topaz`), parçalı `super.img.0..12` desteği ve yerleşik görsel kurulum rehberi (`Fastboot` / `Hibrit` / `TWRP`).
+  - **Rootsuz ADB & FCM Stüdyosu (Uygulama Dondurucu / Susturucu + Çin ROM Bildirim Onarımı):** 24 kritik paketi kilitleyen Bootloop Koruma Kalkanıyla reklam/Çin uygulamalarını güvenle dondurun (`pm disable-user`) veya arka planını susturun (`pm suspend` + `AppOps` — tek tıkla geri alınabilir, Android 17 / HyperOS 4 uyumlu) ve Çin ROM'daki geç bildirimleri rootsuz **FCM Onarımı** (Doze beyaz liste + AppOps + `ACTIVE` bucket + telefonda Otomatik Başlatma kısayolu) ile düzeltin.
+  - **Custom ROM, Otomatik Resmi TWRP / OrangeFox Bulucu & Sideload:** Bağlı cihaz için resmi **OrangeFox** (`.zip` içinden otomatik `recovery.img` çıkarma & MD5 doğrulama) veya **TWRP** sürümlerini tek tıkla bulup indirme, güvenli geçici başlatma (`fastboot boot`) veya kurma, ardından canlı yüzdeli **ADB Sideload** veya `/sdcard/` gönderimi.
   - **Resmi ROM İndirici (8x Turbo):** Bağlı cihazın codename'ine göre (ADB, Recovery veya Fastboot) resmi HyperOS & MIUI **Son Sürümler** ve **Tüm Eski Sürümler Arşivi** taraması, 8 bağlantılı paralel devam ettirilebilir indirme, otomatik **MD5 bütünlük doğrulaması** ve canlı `GB / MB/s` arşiv çıkarma.
   - **Otomatik Donanım Algılamalı Qualcomm EDL (9008) & MediaTek (MTK):** Normal kullanımda üst menüyü kalabalıklaştırmaz; EDL 9008 veya MTK VCOM/BROM cihazı bağlandığında sekme otomatik ortaya çıkıp açılır.
   - **Romster Yedek:** Android **Romster Mobil** uygulamasıyla %100 uyumlu `apps.json` uygulama listesi, Split-APK yedekleme/geri yükleme ve şifreli `.romster` (PBKDF2-HMAC-SHA256 + AES-256-GCM + SHA-256) arşiv eşitleme & doğrulama.
-  - **USB Sürücü Yöneticisi:** Google/Xiaomi Android WinUSB ve Qualcomm 9008 sürücülerini tek tıkla kurma (Windows 10/11 dahili MTP/RNDIS algılamalı).
-  - **6 Derinlikli Liquid Glass Atmosferi:** Derin Okyanus, Kuzey Işıkları, Kozmik Ametist, Volkanik Kehribar, Yakut & Gül, Titanyum Kristal (Koyu & Açık tema, `Ctrl+K` Komut Paleti).
+  - **USB Sürücü Yöneticisi & Güncel Motor + Otomatik Güncelleme Kontrolü:** Google/Xiaomi Android WinUSB ve Qualcomm 9008 sürücülerini tek tıkla kurma (Windows 10/11 dahili MTP/RNDIS algılamalı), gömülü güncel **Google Platform-Tools 37.0.3 (`adb 1.0.41` & `fastboot`)** ve **uygulama içi GitHub Güncelleme Denetleyici** (otomatik SHA-256 doğrulamalı).
+  - **6 Derinlikli Liquid Glass Atmosferi:** Derin Okyanus, Kuzey Işıkları, Kozmik Ametist, Volkanik Kehribar, Yakut & Gül, Titanyum Kristal (Açık & Koyu tema, ana sekmelerde iOS prizmatik kenarlık + lens-glare hüzmesi, `Ctrl+K` Komut Paleti).
 
 ---
 
 ## 📦 İndirme & Kurulum
 
-**[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.0.2.exe`** dosyasını indirip kurulum sihirbazını çalıştırın:
+**[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.0.9.exe`** dosyasını indirip kurulum sihirbazını çalıştırın:
 
 - Başlat Menüsü + isteğe bağlı Masaüstü kısayolu ve Windows *Program Ekle/Kaldır* desteği oluşturur.
 - İndirdiğiniz/çıkardığınız ROM'lar ve yedekler `Belgeler\Romster Flash` klasöründe saklanır (güncelleme veya kaldırmada silinmez).
@@ -81,9 +83,9 @@ Standart karmaşık flaş araçlarının aksine Romster Flash deneyiminize göre
 
 Bağımsız geliştirilen ve ücretli dijital imza (EV Code Signing) sertifikası bulunmayan tüm Windows uygulamalarında olduğu gibi, kurulum dosyasını ilk kez açtığınızda Windows SmartScreen *"Windows bilgisayarınızı korudu"* uyarısı gösterebilir.
 
-- İndirdiğiniz dosyanın orijinalliğini Releases sayfasındaki **`SHA256SUMS.txt`** dosyasıyla doğrulayabilirsiniz:
+- İndirdiğiniz dosyanın orijinalliğini Releases sayfasındaki **`SHA256SUMS.txt`** ve herkese açık **[VirusTotal tarama raporu (0/64 Temiz)](https://www.virustotal.com/gui/file/5d823ac0a968b0d79772db6b36d960952ff376dbbf4217ccd6f5f113f5dfc970)** ile doğrulayabilirsiniz:
   ```powershell
-  Get-FileHash .\RomsterFlash_Setup_v1.0.2.exe -Algorithm SHA256
+  Get-FileHash .\RomsterFlash_Setup_v1.0.9.exe -Algorithm SHA256
   ```
 - Devam etmek için uyarı penceresinde **Ek bilgi → Yine de çalıştır** seçeneğini kullanın.
 
