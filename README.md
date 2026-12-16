@@ -67,7 +67,7 @@ Unlike legacy flash utilities that are easy to misconfigure, Romster Flash adapt
 
 ## 📦 Download & Installation
 
-Download **`RomsterFlash_Setup_v1.0.9.exe`** from **[Releases](../../releases/latest)** and run the Windows setup wizard:
+Download **`RomsterFlash_Setup_v1.0.10.exe`** from **[Releases](../../releases/latest)** and run the Windows setup wizard:
 
 - Creates Start Menu & optional Desktop shortcuts and a clean Add/Remove Programs uninstaller.
 - Stores your downloaded/extracted ROMs and backups in `Documents\Romster Flash` (preserved across upgrades and uninstalls).
@@ -83,9 +83,9 @@ Download **`RomsterFlash_Setup_v1.0.9.exe`** from **[Releases](../../releases/la
 
 Because Romster Flash is an independent free utility without a paid EV Code Signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first launch.
 
-- You can verify the integrity of your download against **`SHA256SUMS.txt`** and the public **[VirusTotal scan report (0/64 Clean)](https://www.virustotal.com/gui/file/5d823ac0a968b0d79772db6b36d960952ff376dbbf4217ccd6f5f113f5dfc970)** on the Releases page:
+- You can verify the integrity of your download against **`SHA256SUMS.txt`** and the public **[VirusTotal scan report (0/56 Clean)](https://www.virustotal.com/gui/file/a22bbffc7ad7564b8b6fb5862d9bf5bcfeef2373e10dd502c2b896dd47a6d4db)** on the Releases page:
   ```powershell
-  Get-FileHash .\RomsterFlash_Setup_v1.0.9.exe -Algorithm SHA256
+  Get-FileHash .\RomsterFlash_Setup_v1.0.10.exe -Algorithm SHA256
   ```
 - Click **More info → Run anyway** to proceed.
 

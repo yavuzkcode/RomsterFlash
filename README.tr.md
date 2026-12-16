@@ -67,7 +67,7 @@ Standart karmaşık flaş araçlarının aksine Romster Flash deneyiminize göre
 
 ## 📦 İndirme & Kurulum
 
-**[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.0.9.exe`** dosyasını indirip kurulum sihirbazını çalıştırın:
+**[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.0.10.exe`** dosyasını indirip kurulum sihirbazını çalıştırın:
 
 - Başlat Menüsü + isteğe bağlı Masaüstü kısayolu ve Windows *Program Ekle/Kaldır* desteği oluşturur.
 - İndirdiğiniz/çıkardığınız ROM'lar ve yedekler `Belgeler\Romster Flash` klasöründe saklanır (güncelleme veya kaldırmada silinmez).
@@ -83,9 +83,9 @@ Standart karmaşık flaş araçlarının aksine Romster Flash deneyiminize göre
 
 Bağımsız geliştirilen ve ücretli dijital imza (EV Code Signing) sertifikası bulunmayan tüm Windows uygulamalarında olduğu gibi, kurulum dosyasını ilk kez açtığınızda Windows SmartScreen *"Windows bilgisayarınızı korudu"* uyarısı gösterebilir.
 
-- İndirdiğiniz dosyanın orijinalliğini Releases sayfasındaki **`SHA256SUMS.txt`** ve herkese açık **[VirusTotal tarama raporu (0/64 Temiz)](https://www.virustotal.com/gui/file/5d823ac0a968b0d79772db6b36d960952ff376dbbf4217ccd6f5f113f5dfc970)** ile doğrulayabilirsiniz:
+- İndirdiğiniz dosyanın orijinalliğini Releases sayfasındaki **`SHA256SUMS.txt`** ve herkese açık **[VirusTotal tarama raporu (0/56 Temiz)](https://www.virustotal.com/gui/file/a22bbffc7ad7564b8b6fb5862d9bf5bcfeef2373e10dd502c2b896dd47a6d4db)** ile doğrulayabilirsiniz:
   ```powershell
-  Get-FileHash .\RomsterFlash_Setup_v1.0.9.exe -Algorithm SHA256
+  Get-FileHash .\RomsterFlash_Setup_v1.0.10.exe -Algorithm SHA256
   ```
 - Devam etmek için uyarı penceresinde **Ek bilgi → Yine de çalıştır** seçeneğini kullanın.
 
