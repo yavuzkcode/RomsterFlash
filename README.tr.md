@@ -6,10 +6,10 @@
 
 **Xiaomi, Qualcomm EDL (9008) ve MediaTek (MTK) cihazlar için modern, güvenli ve Türkçe/İngilizce Windows 10/11 masaüstü ROM flaşlama stüdyosu.**
 
-> **Türkçe & English** | Windows 10 / 11 (x64) | Sıfır dış bağımlılık (.NET 10 gömülü) | Apple Liquid Glass (6 Derinlikli Atmosfer)
+> **Türkçe & English** | Windows 10 / 11 (x64) | Sıfır dış bağımlılık (.NET 10 gömülü) | Mat Arduvaz Arayüz (Koyu & Açık Tema)
 
 <p align="center">
-  <img src="docs/screenshot-fastboot.jpg" alt="Romster Flash — Fastboot ROM & Hızlı Mod Geçişi" width="880" />
+  <img src="docs/screenshot-catalog.jpg" alt="Romster Flash v1.1.0 — Resmi Xiaomi / HyperOS ROM Kataloğu" width="880" />
 </p>
 
 ## 🖼️ Ekran Görüntüleri
@@ -18,21 +18,21 @@
   <tr>
     <td align="center" width="50%">
       <img src="docs/screenshot-wizard.jpg" alt="Başlangıç Sihirbazı (Kolay Mod)" /><br/>
-      <sub><strong>Başlangıç Sihirbazı (Kolay Mod)</strong> — 3 adımda güvenli ROM yükleme</sub>
+      <sub><strong>Başlangıç Sihirbazı (Kolay Mod)</strong> — 3 adımda güvenli ROM yükleme &amp; Modem Onar</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/screenshot-catalog.jpg" alt="Resmi ROM Katalogu — Volkanik Kehribar" /><br/>
-      <sub><strong>Resmi Xiaomi / HyperOS Katalogu</strong> — Volkanik Kehribar Liquid Glass</sub>
+      <img src="docs/screenshot-xiaomieu.jpg" alt="Xiaomi.eu ROM Kataloğu ve İndirici" /><br/>
+      <sub><strong>Xiaomi.eu Stüdyosu</strong> — Canlı SourceForge kataloğu, Hibrit/Fastboot &amp; MD5</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshot-fastboot.jpg" alt="Fastboot ROM & Hızlı Mod Geçişi" /><br/>
-      <sub><strong>Fastboot ROM Stüdyosu</strong> — Flaş Öncesi Kontrol &amp; Tek Tık Hızlı Mod Geçişi</sub>
+      <img src="docs/screenshot-toolbox.jpg" alt="Hızlı Cihaz Araçları ve Fastboot Değişkenleri" /><br/>
+      <sub><strong>Cihaz Araçları</strong> — Tek tık Yeniden Başlatma, A/B Slot &amp; Fastboot getvar</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/screenshot-settings.jpg" alt="Liquid Glass Atmosferleri & Motor Durumu" /><br/>
-      <sub><strong>6 Liquid Glass Atmosferi</strong> — Derinlikli ışık paletleri &amp; Yerleşik Motor Durumu</sub>
+      <img src="docs/screenshot-settings.jpg" alt="Ayarlar, Hafif Cam Derinliği ve Motor Durumu" /><br/>
+      <sub><strong>Ayarlar &amp; Motor Durumu</strong> — Mat Arduvaz / Hafif Cam Derinliği &amp; Güncelleyici</sub>
     </td>
   </tr>
 </table>
@@ -61,13 +61,13 @@ Standart karmaşık flaş araçlarının aksine Romster Flash deneyiminize göre
   - **Otomatik Donanım Algılamalı Qualcomm EDL (9008) & MediaTek (MTK):** Normal kullanımda üst menüyü kalabalıklaştırmaz; EDL 9008 veya MTK VCOM/BROM cihazı bağlandığında sekme otomatik ortaya çıkıp açılır.
   - **Romster Yedek:** Android **Romster Mobil** uygulamasıyla %100 uyumlu `apps.json` uygulama listesi, Split-APK yedekleme/geri yükleme ve şifreli `.romster` (PBKDF2-HMAC-SHA256 + AES-256-GCM + SHA-256) arşiv eşitleme & doğrulama.
   - **USB Sürücü Yöneticisi & Güncel Motor + Otomatik Güncelleme Kontrolü:** Google/Xiaomi Android WinUSB ve Qualcomm 9008 sürücülerini tek tıkla kurma (Windows 10/11 dahili MTP/RNDIS algılamalı), gömülü güncel **Google Platform-Tools 37.0.3 (`adb 1.0.41` & `fastboot`)** ve **uygulama içi GitHub Güncelleme Denetleyici** (otomatik SHA-256 doğrulamalı).
-  - **6 Derinlikli Liquid Glass Atmosferi:** Derin Okyanus, Kuzey Işıkları, Kozmik Ametist, Volkanik Kehribar, Yakut & Gül, Titanyum Kristal (Açık & Koyu tema, ana sekmelerde iOS prizmatik kenarlık + lens-glare hüzmesi, `Ctrl+K` Komut Paleti).
+  - **Mat Arduvaz Arayüz & Opsiyonel Hafif Cam Derinliği:** Göz yormayan Mat Arduvaz Koyu & Açık temalar, kırık taş grisi aktif kartlar, Xiaomi turuncusu vurgular, tema renklerini koruyan aç/kapa **Hafif Liquid Glass (Frosted Slate)** derinliği, uyumlu mat güvenlik kontrolleri, Windows görev çubuğu ilerleme çubuğu + uyku engelleme ve `Ctrl+K` Komut Paleti.
 
 ---
 
 ## 📦 İndirme & Kurulum
 
-**[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.0.10.exe`** dosyasını indirip kurulum sihirbazını çalıştırın:
+**[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.1.0.exe`** dosyasını indirip kurulum sihirbazını çalıştırın:
 
 - Başlat Menüsü + isteğe bağlı Masaüstü kısayolu ve Windows *Program Ekle/Kaldır* desteği oluşturur.
 - İndirdiğiniz/çıkardığınız ROM'lar ve yedekler `Belgeler\Romster Flash` klasöründe saklanır (güncelleme veya kaldırmada silinmez).
@@ -83,9 +83,9 @@ Standart karmaşık flaş araçlarının aksine Romster Flash deneyiminize göre
 
 Bağımsız geliştirilen ve ücretli dijital imza (EV Code Signing) sertifikası bulunmayan tüm Windows uygulamalarında olduğu gibi, kurulum dosyasını ilk kez açtığınızda Windows SmartScreen *"Windows bilgisayarınızı korudu"* uyarısı gösterebilir.
 
-- İndirdiğiniz dosyanın orijinalliğini Releases sayfasındaki **`SHA256SUMS.txt`** ve herkese açık **[VirusTotal tarama raporu (0/56 Temiz)](https://www.virustotal.com/gui/file/a22bbffc7ad7564b8b6fb5862d9bf5bcfeef2373e10dd502c2b896dd47a6d4db)** ile doğrulayabilirsiniz:
+- İndirdiğiniz dosyanın orijinalliğini Releases sayfasındaki **`SHA256SUMS.txt`** ve herkese açık **[VirusTotal tarama raporu (0/63 Temiz)](https://www.virustotal.com/gui/file/667917e2a45c35eafbf3cb71407274c62c7633e726d3c418a4e43960767129d0)** ile doğrulayabilirsiniz:
   ```powershell
-  Get-FileHash .\RomsterFlash_Setup_v1.0.10.exe -Algorithm SHA256
+  Get-FileHash .\RomsterFlash_Setup_v1.1.0.exe -Algorithm SHA256
   ```
 - Devam etmek için uyarı penceresinde **Ek bilgi → Yine de çalıştır** seçeneğini kullanın.
 

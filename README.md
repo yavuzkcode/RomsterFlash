@@ -6,10 +6,10 @@
 
 **A modern, beginner-safe Windows 10/11 desktop ROM flashing studio for Xiaomi, Qualcomm EDL (9008), and MediaTek (MTK) devices.**
 
-> **English & Türkçe** | Windows 10 / 11 (x64) | Self-Contained (.NET 10 bundled) | Apple Liquid Glass UI (6 Layered Atmospheres)
+> **English & Türkçe** | Windows 10 / 11 (x64) | Self-Contained (.NET 10 bundled) | Matte Architectural Slate UI (Dark & Light)
 
 <p align="center">
-  <img src="docs/screenshot-fastboot.jpg" alt="Romster Flash — Fastboot Pipeline & Quick Mode Switch" width="880" />
+  <img src="docs/screenshot-catalog.jpg" alt="Romster Flash v1.1.0 — Official Xiaomi / HyperOS ROM Catalog" width="880" />
 </p>
 
 ## 🖼️ Screenshots
@@ -18,21 +18,21 @@
   <tr>
     <td align="center" width="50%">
       <img src="docs/screenshot-wizard.jpg" alt="Guided Easy Mode Wizard" /><br/>
-      <sub><strong>Guided Wizard (Easy Mode)</strong> — 3-step beginner-safe flashing</sub>
+      <sub><strong>Guided Wizard (Easy Mode)</strong> — 3-step beginner-safe flashing &amp; Modem Rescue</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/screenshot-catalog.jpg" alt="Official ROM Catalog — Molten Amber" /><br/>
-      <sub><strong>Official Xiaomi / HyperOS Catalog</strong> — Molten Amber Liquid Glass</sub>
+      <img src="docs/screenshot-xiaomieu.jpg" alt="Xiaomi.eu ROM Catalog &amp; Downloader" /><br/>
+      <sub><strong>Xiaomi.eu Studio</strong> — Live SourceForge catalog, Hybrid/Fastboot badges &amp; MD5</sub>
     </td>
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshot-fastboot.jpg" alt="Fastboot ROM & Quick Mode Switch" /><br/>
-      <sub><strong>Fastboot ROM Studio</strong> — Pre-Flight Checks &amp; 1-Click Quick Mode Switch</sub>
+      <img src="docs/screenshot-toolbox.jpg" alt="Quick Device Toolbox &amp; Variable Inspector" /><br/>
+      <sub><strong>Device Toolbox</strong> — 1-click Reboot modes, A/B slot control &amp; Fastboot getvar</sub>
     </td>
     <td align="center" width="50%">
-      <img src="docs/screenshot-settings.jpg" alt="Liquid Glass Atmospheres & Engine Health" /><br/>
-      <sub><strong>6 Liquid Glass Atmospheres</strong> — Deep refraction palettes &amp; Engine Health</sub>
+      <img src="docs/screenshot-settings.jpg" alt="Settings, Subtle Frosted Glass &amp; Engine Health" /><br/>
+      <sub><strong>Settings &amp; Engine Health</strong> — Matte Slate / Subtle Frosted Glass &amp; Updater</sub>
     </td>
   </tr>
 </table>
@@ -61,13 +61,13 @@ Unlike legacy flash utilities that are easy to misconfigure, Romster Flash adapt
   - **Auto-Surfacing Qualcomm EDL (9008) & MediaTek (MTK):** Keeps the top bar clean during everyday Fastboot/ADB work and automatically reveals & opens the EDL or MTK workspace the instant a 9008 or VCOM/BROM device connects.
   - **Romster Backup Hub:** 100% compatible with the **Romster Mobile** Android companion app — filtered `apps.json` export/compare, Split-APK pull & batch install, and encrypted `.romster` (PBKDF2-HMAC-SHA256 + AES-256-GCM + SHA-256) archive sync & verification.
   - **USB Driver Manager & Up-to-Date Engine:** One-click signed driver installer for Google/Xiaomi Android WinUSB and Qualcomm 9008 (with native Windows 10/11 MTP/RNDIS detection), bundled **Google Platform-Tools 37.0.3 (`adb 1.0.41` & `fastboot`)**, and an **in-app GitHub Release Update Checker** with automatic SHA-256 verification.
-  - **6 Dimensional Liquid Glass Atmospheres:** Deep Ocean, Aurora Emerald, Cosmic Amethyst, Molten Amber, Ruby Rose, and Titanium Frost (Fluent Light & Dark themes, iOS prismatic tab rim with lens-glare glint, `Ctrl+K` Command Palette).
+  - **Matte Architectural Slate UI & Optional Subtle Frosted Glass:** Handcrafted, zero-clutter Matte Slate Dark & Light themes with muted stone-grey active elevation, Xiaomi Orange accents, toggleable **Subtle Liquid Glass (Frosted Slate)** surface depth, cohesive matte safety controls, personalized greeting, Windows taskbar progress + sleep prevention, and `Ctrl+K` Command Palette.
 
 ---
 
 ## 📦 Download & Installation
 
-Download **`RomsterFlash_Setup_v1.0.10.exe`** from **[Releases](../../releases/latest)** and run the Windows setup wizard:
+Download **`RomsterFlash_Setup_v1.1.0.exe`** from **[Releases](../../releases/latest)** and run the Windows setup wizard:
 
 - Creates Start Menu & optional Desktop shortcuts and a clean Add/Remove Programs uninstaller.
 - Stores your downloaded/extracted ROMs and backups in `Documents\Romster Flash` (preserved across upgrades and uninstalls).
@@ -83,9 +83,9 @@ Download **`RomsterFlash_Setup_v1.0.10.exe`** from **[Releases](../../releases/l
 
 Because Romster Flash is an independent free utility without a paid EV Code Signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first launch.
 
-- You can verify the integrity of your download against **`SHA256SUMS.txt`** and the public **[VirusTotal scan report (0/56 Clean)](https://www.virustotal.com/gui/file/a22bbffc7ad7564b8b6fb5862d9bf5bcfeef2373e10dd502c2b896dd47a6d4db)** on the Releases page:
+- You can verify the integrity of your download against **`SHA256SUMS.txt`** and the public **[VirusTotal scan report (0/63 Clean)](https://www.virustotal.com/gui/file/667917e2a45c35eafbf3cb71407274c62c7633e726d3c418a4e43960767129d0)** on the Releases page:
   ```powershell
-  Get-FileHash .\RomsterFlash_Setup_v1.0.10.exe -Algorithm SHA256
+  Get-FileHash .\RomsterFlash_Setup_v1.1.0.exe -Algorithm SHA256
   ```
 - Click **More info → Run anyway** to proceed.
 
