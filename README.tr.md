@@ -4,7 +4,7 @@
   <a href="README.md">🇬🇧 English</a> &nbsp;|&nbsp; <strong>🇹🇷 Türkçe</strong>
 </p>
 
-**Xiaomi, Qualcomm EDL (9008) ve MediaTek (MTK) cihazlar için modern, güvenli ve Türkçe/İngilizce Windows 10/11 masaüstü ROM flaşlama stüdyosu.**
+**Xiaomi (HyperOS / MIUI / Xiaomi.eu) cihazlar için modern Windows 10/11 masaüstü ROM flaşlama stüdyosu — deneysel Qualcomm EDL ve MediaTek desteği ile.**
 
 > **Türkçe & English** | Windows 10 / 11 (x64) | Sıfır dış bağımlılık (.NET 10 gömülü) | Mat Arduvaz Arayüz (Koyu & Açık Tema)
 
@@ -12,13 +12,42 @@
   <img src="docs/screenshot-catalog.jpg" alt="Romster Flash v1.1.0 — Resmi Xiaomi / HyperOS ROM Kataloğu" width="880" />
 </p>
 
+> [!WARNING]
+> **Aktif Geliştirme / Beta — Tüm Sorumluluk Kullanıcıya Aittir:**
+> ROM, bootloader veya modem bölümü flaşlamak her zaman veri kaybı, şebeke kaybı veya cihazın açılmaması (brick) riski taşır. **İşlem öncesinde mutlaka verilerinizi yedekleyin.**
+> - **IMEI Tamiri (Repair) Uyarısı:** Cihazınızda daha önce **IMEI tamiri** veya özel modem/EFS/NVDATA müdahalesi yapıldıysa, ROM flaşlamak, A/B slot değiştirmek (*ters slot* kayıtları dahil) veya modem flaşlamak bu bölümleri değiştirip **şebeke/IMEI kaybına** ya da **`NV Data is corrupted`** hatasına yol açabilir.
+> - **EDL & MTK Deneyseldir:** Qualcomm EDL (9008) ve MediaTek (MTK) akışları **henüz gerçek cihazda test edilmemiştir** ve çoğu modern Xiaomi cihazında resmi **Xiaomi Yetkili Hesabı (Auth)** gerekir.
+
+---
+
+## 🚀 Hızlı Başlangıç
+
+1. **[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.1.1.exe`** dosyasını indirin ve `SHA256SUMS.txt` ile doğrulayın.
+2. Windows kurulum sihirbazını çalıştırın *(flaş araçları `Tools/` içinde yerleşik gelir; indirilen ROM'lar ve yedekler `Belgeler\Romster Flash` klasöründe saklanır)*.
+3. Telefonunuzu USB ile bağlayın (Fastboot takılırsa anakart arka USB 2.0 portunu tercih edin); gerekirse **Sürücüler** sekmesinden WinUSB sürücüsünü kurun.
+4. **Başlangıç Sihirbazı** (veya **Fastboot & ROM İndir**) üzerinden cihazınıza uygun Fastboot ROM'u indirin/seçin, flaş öncesi güvenlik kontrollerini (codename, ARB, bootloader kilidi, bölge) gözden geçirip **`Clean All`** ile yüklemeyi başlatın.
+
+---
+
+## ✨ Neden Romster Flash?
+
+- **🛡️ Backend & Flaş Öncesi Güvenlik Kalkanları:** Pazarlama adına değil kesin donanım codename eşleşmesine bakar; kesin **Anti-Rollback (ARB)** ihlallerini (`cihaz > ROM`) tüm modlarda engeller; codename doğrulanamıyorsa veya CN→Global çapraz bölgeyse **`Clean All & Lock`** işlemini bloke eder ve Çin (`_cn_`) ROM farklarını açıkça uyarır.
+- **⚡ Resmi ROM Kataloğu & Xiaomi.eu Stüdyosu:** Son sürümler ve eski sürüm arşivinde arama, 8 bağlantılı devam ettirilebilir indirme (`Duraklat` / `Devam Et` / `İptal Et`), MD5 kontrolü, canlı ilerlemeli `.tgz`/`.zip` çıkarma ve diskteki İndirilmiş / Çıkarılmış / Yarım ROM'ları otomatik algılama.
+- **🔧 Başlangıç Sihirbazı + Uzman Stüdyosu:** Yeni başlayanlar için kilitleme seçeneğini gizleyen 3 adımlı akış ile Uzman araçları bir arada: Tekil İmaj & A/B Kuyruğu, Custom ROM / Resmi TWRP & OrangeFox Bulucu + ADB Sideload, Cihaz Araçları (slot/komut onaylı), uyku engelleme ve görev çubuğu ilerlemesi.
+- **📡 Modem Teşhis, Modem Onar & Şifreli Kritik Bölüm Yedeği:** Kesinlikle salt okunur Baseband/IMEI/modem bölümü teşhisi, veri silmeden modem flaşlama yardımcısı ve Uzman Modu'na özel AES-256-GCM şifreli kritik bölüm yedekleme/geri yükleme *(yalnızca TWRP/OrangeFox Recovery ADB veya rootlu ADB — aynı cihaz parmak izi doğrulamalı)*.
+- **🔒 Gizlilik Maskeli Loglar & Uygulama İçi Güncelleyici:** Kopyalanan/kaydedilen loglar ve `getvar all` çıktılarında seri no, IMEI/MEID, token ve MAC adreslerini otomatik maskeler; gömülü Google Platform-Tools 37.0.3 içerir ve GitHub güncellemelerini `SHA256SUMS.txt` ile doğrular.
+
+👉 Tüm modüllerin ayrıntıları için **[docs/FEATURES.md](docs/FEATURES.md)**, yarıda kalan flaş kurtarma, EDL/MTK sınırları ve hata bildirimi logları için **[docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)** belgelerine bakın.
+
+---
+
 ## 🖼️ Ekran Görüntüleri
 
 <table>
   <tr>
     <td align="center" width="50%">
       <img src="docs/screenshot-wizard.jpg" alt="Başlangıç Sihirbazı (Kolay Mod)" /><br/>
-      <sub><strong>Başlangıç Sihirbazı (Kolay Mod)</strong> — 3 adımda güvenli ROM yükleme &amp; Modem Onar</sub>
+      <sub><strong>Başlangıç Sihirbazı (Kolay Mod)</strong> — 3 adımda Fastboot yükleme &amp; güvenlik kontrolü</sub>
     </td>
     <td align="center" width="50%">
       <img src="docs/screenshot-xiaomieu.jpg" alt="Xiaomi.eu ROM Kataloğu ve İndirici" /><br/>
@@ -27,71 +56,71 @@
   </tr>
   <tr>
     <td align="center" width="50%">
-      <img src="docs/screenshot-toolbox.jpg" alt="Hızlı Cihaz Araçları ve Fastboot Değişkenleri" /><br/>
-      <sub><strong>Cihaz Araçları</strong> — Tek tık Yeniden Başlatma, A/B Slot &amp; Fastboot getvar</sub>
+      <img src="docs/screenshot-toolbox.jpg" alt="Hızlı Cihaz Araçları ve Değişken İnceleyici" /><br/>
+      <sub><strong>Cihaz Araçları</strong> — Yeniden başlatma, A/B slot koruması, getvar &amp; teşhis</sub>
     </td>
     <td align="center" width="50%">
       <img src="docs/screenshot-settings.jpg" alt="Ayarlar, Hafif Cam Derinliği ve Motor Durumu" /><br/>
-      <sub><strong>Ayarlar &amp; Motor Durumu</strong> — Mat Arduvaz / Hafif Cam Derinliği &amp; Güncelleyici</sub>
+      <sub><strong>Ayarlar &amp; Yerleşik Motor Durumu</strong> — Mat Arduvaz / Hafif Cam &amp; Güncelleyici</sub>
     </td>
   </tr>
 </table>
 
-> [!WARNING]
-> **Deneme (Beta) Sürümü — Tüm Sorumluluk Kullanıcıya Aittir:**
-> Romster Flash şu anda aktif geliştirme ve test (beta) aşamasındadır. ROM, bootloader veya sistem bölümü flaşlamak doğası gereği her zaman risk taşır (veri kaybı veya cihazın açılmaması / brick dahil). **İşlem öncesinde mutlaka önemli verilerinizi yedekleyin.** Bu yazılımı indirerek ve kullanarak doğabilecek tüm sonuçların sorumluluğunu kabul etmiş olursunuz; geliştirici olası cihaz arızaları veya veri kayıplarından sorumlu tutulamaz.
+---
+
+## 📱 Test Edilen Cihaz Uyumluluk Tablosu
+
+Yalnızca **gerçek cihaz üzerinde bizzat doğrulanmış** modeller ve özellikler listelenmiştir:
+
+| Cihaz | Codename / Bölge | Test Edilen Özellikler | Notlar |
+| :--- | :--- | :--- | :--- |
+| **Xiaomi 17** | `pudding` (Çin) | Resmi ROM İndirme, Fastboot ROM Flaş | Gerçek cihazda doğrulandı |
+| **Xiaomi 11T Pro** | `vili` | Resmi ROM İndirme, Fastboot ROM Flaş | Gerçek cihazda doğrulandı |
+| **Redmi Note 17 Pro** | Çin | Modem Flaşlama (Manuel dosya seçimi) | Fastboot ROM'dan modem manuel çekilerek doğrulandı; otomatik arşiv çekme bu cihazın dosya yapısını yakalayamadı |
+| **Qualcomm EDL (9008)** | — | **Gerçek cihazda test edilmedi** | Deneysel; çoğu modern Xiaomi cihazında resmi Xiaomi Yetkili Hesabı (Auth) gerekir |
+| **MediaTek (MTK)** | — | **Gerçek cihazda test edilmedi** | Deneysel; birçok modern Xiaomi MTK cihazında yetkili hesap / geçerli `.auth` gerekir |
 
 ---
 
-## ✨ Neden Romster Flash?
+## ⚠️ Doğrulama, Sınırlar & SmartScreen
 
-Standart karmaşık flaş araçlarının aksine Romster Flash deneyiminize göre iki çalışma modu sunar:
-
-- **🛡️ Başlangıç Sihirbazı (Kolay Mod — Varsayılan):**
-  - Teknik bilgisi olmayan kullanıcılar için 3 basit adımda güvenli ROM yükleme akışı.
-  - Yanlışlıkla bootloader kilitleyerek cihazı brick etme riskini önlemek için `Clean All & Lock` gizlenir.
-  - Yanlış codename, kilitli bootloader ve eksik dosya kontrolleri otomatik yapılır; **Anti-Rollback (ARB)** riski net uyarıyla gösterilip karar kullanıcıya bırakılır.
-- **🔧 Uzman Modu:**
-  - **Fastboot ROM & Şebeke / Modem Onarımı:** Resmi `.tgz` ve çıkarılmış ROM klasörü flaşlama (`Clean All`, `Save User Data`, `Clean All & Lock`, ham `.bat` uyumlu mod, **Çin (`CN`) donanım algılama** + belirgin bölge uyarı bandı & **Çin Modemini Koru** seçeneği, ayrıca **Şebekem Gitti (Modem Onar)** akıllı akış çekici ile veri silmeden orijinal donanım modemini geri yükleme).
-  - **Tekil İmaj & Kuyruk:** `boot`, `init_boot`, `vendor_boot`, `recovery`, `modemfirmware`, `modem`, `vbmeta` (`--disable-verity` / `--disable-verification`) gibi tekil bölümleri A/B slot seçimiyle kuyruk halinde flaşlama.
-  - **Özel Xiaomi.eu Stüdyosu (MIUI 10–14 & HyperOS 1–3):** Canlı SourceForge kataloğu, otomatik codename eşleme (`vili` ↔ `XM11TPro`, `alioth` ↔ `HMK40_POCOF3` vb.), 8x Turbo indirme + resmi MD5 doğrulama, hızlı `.zip` çıkarıcı, çoklu-codename kontrolü (`marble, marblein` / `tapas, topaz`), parçalı `super.img.0..12` desteği ve yerleşik görsel kurulum rehberi (`Fastboot` / `Hibrit` / `TWRP`).
-  - **Rootsuz ADB & FCM Stüdyosu (Uygulama Dondurucu / Susturucu + Çin ROM Bildirim Onarımı):** 24 kritik paketi kilitleyen Bootloop Koruma Kalkanıyla reklam/Çin uygulamalarını güvenle dondurun (`pm disable-user`) veya arka planını susturun (`pm suspend` + `AppOps` — tek tıkla geri alınabilir, Android 17 / HyperOS 4 uyumlu) ve Çin ROM'daki geç bildirimleri rootsuz **FCM Onarımı** (Doze beyaz liste + AppOps + `ACTIVE` bucket + telefonda Otomatik Başlatma kısayolu) ile düzeltin.
-  - **Custom ROM, Otomatik Resmi TWRP / OrangeFox Bulucu & Sideload:** Bağlı cihaz için resmi **OrangeFox** (`.zip` içinden otomatik `recovery.img` çıkarma & MD5 doğrulama) veya **TWRP** sürümlerini tek tıkla bulup indirme, güvenli geçici başlatma (`fastboot boot`) veya kurma, ardından canlı yüzdeli **ADB Sideload** veya `/sdcard/` gönderimi.
-  - **Resmi ROM İndirici (8x Turbo):** Bağlı cihazın codename'ine göre (ADB, Recovery veya Fastboot) resmi HyperOS & MIUI **Son Sürümler** ve **Tüm Eski Sürümler Arşivi** taraması, 8 bağlantılı paralel devam ettirilebilir indirme, otomatik **MD5 bütünlük doğrulaması** ve canlı `GB / MB/s` arşiv çıkarma.
-  - **Otomatik Donanım Algılamalı Qualcomm EDL (9008) & MediaTek (MTK):** Normal kullanımda üst menüyü kalabalıklaştırmaz; EDL 9008 veya MTK VCOM/BROM cihazı bağlandığında sekme otomatik ortaya çıkıp açılır.
-  - **Romster Yedek:** Android **Romster Mobil** uygulamasıyla %100 uyumlu `apps.json` uygulama listesi, Split-APK yedekleme/geri yükleme ve şifreli `.romster` (PBKDF2-HMAC-SHA256 + AES-256-GCM + SHA-256) arşiv eşitleme & doğrulama.
-  - **USB Sürücü Yöneticisi & Güncel Motor + Otomatik Güncelleme Kontrolü:** Google/Xiaomi Android WinUSB ve Qualcomm 9008 sürücülerini tek tıkla kurma (Windows 10/11 dahili MTP/RNDIS algılamalı), gömülü güncel **Google Platform-Tools 37.0.3 (`adb 1.0.41` & `fastboot`)** ve **uygulama içi GitHub Güncelleme Denetleyici** (otomatik SHA-256 doğrulamalı).
-  - **Mat Arduvaz Arayüz & Opsiyonel Hafif Cam Derinliği:** Göz yormayan Mat Arduvaz Koyu & Açık temalar, kırık taş grisi aktif kartlar, Xiaomi turuncusu vurgular, tema renklerini koruyan aç/kapa **Hafif Liquid Glass (Frosted Slate)** derinliği, uyumlu mat güvenlik kontrolleri, Windows görev çubuğu ilerleme çubuğu + uyku engelleme ve `Ctrl+K` Komut Paleti.
-
----
-
-## 📦 İndirme & Kurulum
-
-**[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.1.0.exe`** dosyasını indirip kurulum sihirbazını çalıştırın:
-
-- Başlat Menüsü + isteğe bağlı Masaüstü kısayolu ve Windows *Program Ekle/Kaldır* desteği oluşturur.
-- İndirdiğiniz/çıkardığınız ROM'lar ve yedekler `Belgeler\Romster Flash` klasöründe saklanır (güncelleme veya kaldırmada silinmez).
-
-### Gereksinimler
-- Windows 10 veya Windows 11 (64-bit)
-- **Microsoft Edge WebView2 Runtime** (Windows 11'de ve güncel Windows 10'da zaten yüklüdür)
-- Harici `.NET` kurulumu **gerekmez** (uygulama içinde gömülüdür).
-
----
-
-## ⚠️ Windows SmartScreen Uyarısı Hakkında
-
-Bağımsız geliştirilen ve ücretli dijital imza (EV Code Signing) sertifikası bulunmayan tüm Windows uygulamalarında olduğu gibi, kurulum dosyasını ilk kez açtığınızda Windows SmartScreen *"Windows bilgisayarınızı korudu"* uyarısı gösterebilir.
-
-- İndirdiğiniz dosyanın orijinalliğini Releases sayfasındaki **`SHA256SUMS.txt`** ve herkese açık **[VirusTotal tarama raporu (0/63 Temiz)](https://www.virustotal.com/gui/file/667917e2a45c35eafbf3cb71407274c62c7633e726d3c418a4e43960767129d0)** ile doğrulayabilirsiniz:
+### SHA-256 & VirusTotal
+- **[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.1.1.exe`** dosyasını indirip **`SHA256SUMS.txt`** ile doğrulayın:
   ```powershell
-  Get-FileHash .\RomsterFlash_Setup_v1.1.0.exe -Algorithm SHA256
+  Get-FileHash .\RomsterFlash_Setup_v1.1.1.exe -Algorithm SHA256
   ```
-- Devam etmek için uyarı penceresinde **Ek bilgi → Yine de çalıştır** seçeneğini kullanın.
+- **VirusTotal (`2026-12-17`, 0/58 Temiz):** [Herkese açık tarama raporunu görüntüle (`45d8fe16...5ec6f045`)](https://www.virustotal.com/gui/file/45d8fe1688dc932bbecaecad60023a5c894df7e12ff4e5d821cb8efa5ec6f045)
+- **Windows SmartScreen:** Ücretli EV Code Signing sertifikası bulunmadığından Windows ilk açılışta *"Windows bilgisayarınızı korudu"* uyarısı gösterebilir. Yukarıdaki SHA-256 özetini doğruladıktan sonra **Ek bilgi → Yine de çalıştır** seçeneğini kullanın.
+
+### Önemli Sınırlar (Neyi Garanti Etmez?)
+- **MD5:** Yalnızca indirme sırasında oluşan dosya bozulmasını tespit eder; sunucu/ayna güvenliğini kriptografik olarak garanti etmez.
+- **SHA-256 (`SHA256SUMS.txt`):** Dosyanın bu sürümün özetine uyduğunu doğrular; ücretli Windows dijital imzası yerine geçmez.
+- **Anti-Rollback (ARB) Koruması:** `cihaz > ROM` durumunda flaşı engeller ve okunamadığında uyarır; ancak `getvar anti` değerini yanlış bildiren özel/yamalı bootloader'lara karşı garanti vermez.
+- Yarıda kalan flaş kurtarma ve hata bildirimi için gerekli loglar: **[docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)**.
 
 ---
 
-## 🛡️ Güvenlik & Sorumluluk Notu
+## 📦 Gereksinimler
 
-- Romster Flash **yalnızca resmi ve meşru** ROM flaşlama, yedekleme ve kurtarma işlemleri içindir. IMEI/MEID değiştirme, FRP/Mi Account kilit aşma veya yetkisiz sunucu atlatma araçları **içermez**.
-- Resmi Fastboot ROM flaşlarken cihazınızın orijinal bölge uyumluluğundan emin değilseniz daima **`Clean All`** (kilidi açık bırak) seçeneğini kullanın; **`Clean All & Lock`** yalnızca cihazın kendi orijinal bölge ROM'unda kullanılmalıdır.
+- Windows 10 veya Windows 11 (64-bit)
+- **Microsoft Edge WebView2 Runtime** (Windows 11 ve güncel Windows 10'da hazır yüklüdür)
+- Harici `.NET` kurulumu gerekmez (`.NET 10` uygulama içinde gömülüdür)
+
+---
+
+## 📄 Lisans & Üçüncü Taraf Bileşenler
+
+- **Romster Flash:** **Kapalı Kaynak — Ücretsiz Dağıtım (All Rights Reserved).** Derlenmiş Windows kurulum paketleri GitHub Releases üzerinden ücretsiz dağıtılır; kaynak kod kamuya açık lisanslı değildir.
+- **Kapsam Notu:** Yalnızca meşru flaşlama, teşhis ve yedekleme işlemleri içindir. IMEI/MEID yazma/değiştirme, FRP/Mi Account kilit aşma veya yetkisiz EDL/MTK sunucu atlatma araçları **içermez**.
+
+### Gömülü Üçüncü Taraf Bileşenler (`Tools/` & Çalışma Zamanı)
+| Bileşen | Kullanım | Lisans / Kaynak |
+| :--- | :--- | :--- |
+| **Google Android Platform-Tools 37.0.3** (`adb`, `fastboot`, `make_f2fs`, `mke2fs`) | ADB ve Fastboot işlemleri | Apache License 2.0 (Google / AOSP) |
+| **.NET 10 Runtime** (gömülü) | Uygulama çalışma zamanı | MIT License (Microsoft) |
+| **Microsoft Edge WebView2 SDK** | Masaüstü arayüz motoru | Microsoft Software License |
+| **Qualcomm Araçları** (`QSaharaServer.exe`, `fh_loader.exe`, `lsusb.exe`) | Deneysel EDL (9008) flaşlama | Tescilli / Proprietary (Qualcomm / Xiaomi MiFlash paketi) |
+| **MediaTek SP Download Tool & DA** (`SP_download_tool.exe`) | Deneysel MTK flaşlama | Tescilli / Proprietary (MediaTek / Xiaomi MiFlash paketi) |
+| **USB Sürücüleri** (Google WinUSB, Qualcomm QDLoader, Microsoft MTP/RNDIS, Nvidia) | Opsiyonel USB sürücü kurulumu | Üretici imzalı tescilli / Apache-2.0 (`NOTICE.txt` dahil) |
+
+> *Yasal Not: Romster Flash bağımsız bir topluluk projesidir; Xiaomi Inc., Qualcomm veya MediaTek ile resmi bir bağlantısı, ortaklığı ya da sponsorluğu yoktur.*

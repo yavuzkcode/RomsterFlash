@@ -4,7 +4,7 @@
   <strong>🇬🇧 English</strong> &nbsp;|&nbsp; <a href="README.tr.md">🇹🇷 Türkçe</a>
 </p>
 
-**A modern, beginner-safe Windows 10/11 desktop ROM flashing studio for Xiaomi, Qualcomm EDL (9008), and MediaTek (MTK) devices.**
+**A modern Windows 10/11 desktop ROM flashing studio for Xiaomi (HyperOS / MIUI / Xiaomi.eu), with experimental Qualcomm EDL & MediaTek support.**
 
 > **English & Türkçe** | Windows 10 / 11 (x64) | Self-Contained (.NET 10 bundled) | Matte Architectural Slate UI (Dark & Light)
 
@@ -12,13 +12,42 @@
   <img src="docs/screenshot-catalog.jpg" alt="Romster Flash v1.1.0 — Official Xiaomi / HyperOS ROM Catalog" width="880" />
 </p>
 
+> [!WARNING]
+> **Active Development / Beta — Use at Your Own Risk:**
+> Flashing firmware, bootloaders, or modem partitions always carries risk of data loss, signal loss, or bricking. **Always back up your data first.**
+> - **IMEI Repair Notice:** On devices that previously underwent **IMEI repair** or custom modem/EFS/NVDATA modifications, flashing a ROM, changing A/B slots, or flashing modem partitions can overwrite patched partitions and cause **signal/IMEI loss** or **`NV Data is corrupted`**.
+> - **EDL & MTK Are Experimental:** Qualcomm EDL (9008) and MediaTek (MTK) flashing have **not yet been tested on physical hardware** and most modern Xiaomi devices require an official **Xiaomi Authorized Account**.
+
+---
+
+## 🚀 Quick Start
+
+1. Download **`RomsterFlash_Setup_v1.1.1.exe`** from **[Releases](../../releases/latest)** and verify its SHA-256 checksum.
+2. Run the Windows installer (bundled flashing tools live in `Tools/`; downloaded ROMs & backups stay in `Documents\Romster Flash`).
+3. Connect your Xiaomi device via USB (use a rear USB 2.0 port if Fastboot stalls) and install missing WinUSB drivers from the **Drivers** tab if needed.
+4. In **Guided Wizard** (or **Fastboot & ROM Downloads**), download or select a matching Fastboot ROM, review the Pre-Flight safety checks (codename, ARB, bootloader status, region), and start flashing with **`Clean All`** (keep bootloader unlocked unless region-matched).
+
+---
+
+## ✨ Why Romster Flash?
+
+- **🛡️ Backend & Pre-Flight Safety Guards:** Enforces exact hardware codename verification (never marketing name), hard-blocks definite **Anti-Rollback (ARB)** violations (`device > ROM`) in all modes, blocks **`Clean All & Lock`** on mismatched/unverified codenames or CN-to-Global cross-region installs, and flags China (`_cn_`) ROM differences before flashing.
+- **⚡ Official ROM Catalog & Xiaomi.eu Studio:** Browse Latest Releases and Historical Archives, download with 8-connection resumable transfer (`Pause` / `Resume` / `Cancel`), verify MD5, extract `.tgz`/`.zip` archives with live progress, and detect local Downloaded / Extracted / Partial ROMs automatically.
+- **🔧 Guided Wizard + Expert Workbench:** Beginner-friendly 3-step Fastboot flow alongside Expert tools: Single Image & A/B Queue, Custom ROM / Official TWRP & OrangeFox Auto-Finder + ADB Sideload, Device Toolbox (with slot/command confirmations), and Windows sleep prevention + taskbar progress.
+- **📡 Modem Diagnostics, Modem Rescue & Encrypted Critical Backups:** Strictly read-only Baseband/IMEI/modem partition diagnostics, targeted Modem Rescue without wiping user data, and Expert-mode AES-256-GCM encrypted critical partition backup/restore (TWRP/OrangeFox Recovery ADB or rooted ADB only, same-device fingerprint verified).
+- **🔒 Privacy-First Logs & In-App Updater:** Automatically masks serial numbers, IMEI/MEID, tokens, and MAC addresses when copying or exporting logs / `getvar all`, includes bundled Google Platform-Tools 37.0.3, and verifies GitHub app updates via `SHA256SUMS.txt`.
+
+👉 For full module documentation, see **[docs/FEATURES.md](docs/FEATURES.md)**. For recovery steps, EDL/MTK limits, and log reporting, see **[docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)**.
+
+---
+
 ## 🖼️ Screenshots
 
 <table>
   <tr>
     <td align="center" width="50%">
       <img src="docs/screenshot-wizard.jpg" alt="Guided Easy Mode Wizard" /><br/>
-      <sub><strong>Guided Wizard (Easy Mode)</strong> — 3-step beginner-safe flashing &amp; Modem Rescue</sub>
+      <sub><strong>Guided Wizard (Easy Mode)</strong> — 3-step Fastboot flashing &amp; Pre-Flight checks</sub>
     </td>
     <td align="center" width="50%">
       <img src="docs/screenshot-xiaomieu.jpg" alt="Xiaomi.eu ROM Catalog &amp; Downloader" /><br/>
@@ -28,70 +57,70 @@
   <tr>
     <td align="center" width="50%">
       <img src="docs/screenshot-toolbox.jpg" alt="Quick Device Toolbox &amp; Variable Inspector" /><br/>
-      <sub><strong>Device Toolbox</strong> — 1-click Reboot modes, A/B slot control &amp; Fastboot getvar</sub>
+      <sub><strong>Device Toolbox</strong> — Reboot modes, A/B slot guards, getvar &amp; diagnostics</sub>
     </td>
     <td align="center" width="50%">
       <img src="docs/screenshot-settings.jpg" alt="Settings, Subtle Frosted Glass &amp; Engine Health" /><br/>
-      <sub><strong>Settings &amp; Engine Health</strong> — Matte Slate / Subtle Frosted Glass &amp; Updater</sub>
+      <sub><strong>Settings &amp; Bundled Engine Health</strong> — Matte Slate / Subtle Frosted Glass &amp; Updater</sub>
     </td>
   </tr>
 </table>
 
-> [!WARNING]
-> **Beta / Experimental Release — Use at Your Own Risk:**
-> Romster Flash is currently in active testing/beta stage. Flashing firmware, bootloaders, or system partitions always carries inherent risk (including data loss or bricking). **Always back up your important data before flashing.** By downloading or using this software, you accept full responsibility for any outcome — the developer cannot be held liable for bricked devices, dead SD cards, or lost data.
+---
+
+## 📱 Tested Device Compatibility
+
+Only devices and features **personally verified on physical hardware** are marked as tested:
+
+| Device | Codename / Region | Tested Features | Notes |
+| :--- | :--- | :--- | :--- |
+| **Xiaomi 17** | `pudding` (China) | Official ROM Download, Fastboot ROM Flash | Verified on physical device |
+| **Xiaomi 11T Pro** | `vili` | Official ROM Download, Fastboot ROM Flash | Verified on physical device |
+| **Redmi Note 17 Pro** | China | Modem Flash (Manual selection) | Worked after manually extracting/selecting the modem image from Fastboot ROM; automatic extraction did not match its ROM layout |
+| **Qualcomm EDL (9008)** | — | **Not tested on physical hardware** | Experimental; most modern Xiaomi devices require an official Xiaomi Authorized Account |
+| **MediaTek (MTK)** | — | **Not tested on physical hardware** | Experimental; many modern Xiaomi MTK devices require an authorized account / valid `.auth` |
 
 ---
 
-## ✨ Why Romster Flash?
+## ⚠️ Verification, Limitations & SmartScreen
 
-Unlike legacy flash utilities that are easy to misconfigure, Romster Flash adapts to your experience level with two dedicated modes:
-
-- **🛡️ Guided Wizard (Easy Mode — Default):**
-  - Safe 3-step flashing workflow designed so beginners can install official ROMs without bricking their device.
-  - Hides `Clean All & Lock` by default to prevent accidental region-lock bricks.
-  - Automatically runs pre-flight checks for wrong codename, locked bootloader, and missing ROM files. **Anti-Rollback (ARB)** risk is clearly surfaced with an explicit confirmation modal, leaving the final decision to the user.
-- **🔧 Expert Mode:**
-  - **Fastboot ROM & Modem Rescue:** Flash official `.tgz` archives or extracted ROM folders (`Clean All`, `Save User Data`, `Clean All & Lock`, raw `.bat` compatibility mode, **China (`CN`) hardware auto-detection** with cross-region relock brick guard & **Preserve China Modem** skip option, plus 1-click **No Signal / Smart Modem Rescue** streaming `.tgz` extractor that repairs cross-region baseband without wiping data).
-  - **Single Image & Queue:** Queue individual partitions (`boot`, `init_boot`, `vendor_boot`, `recovery`, `modemfirmware`, `modem`, `vbmeta` with `--disable-verity` / `--disable-verification`) with full A/B slot control.
-  - **Dedicated Xiaomi.eu Studio (MIUI 10–14 & HyperOS 1–3):** Live SourceForge Xiaomi.eu catalog with smart codename alias matching (`vili` ↔ `XM11TPro`, `alioth` ↔ `HMK40_POCOF3`, etc.), 8x Turbo download + automatic MD5 check, streaming `.zip` extraction, multi-codename validation (`marble, marblein` / `tapas, topaz`), split `super.img.0..12` support, and a built-in visual installation guide (`Fastboot` vs `Hybrid` vs `TWRP`).
-  - **Rootless ADB & FCM Studio (App Freezer / Quiet Mode + China ROM Push Fix):** Safely freeze (`pm disable-user`) or quiet (`pm suspend` + `AppOps`) ad/bloat packages with a 24-package Bootloop Shield (100% reversible, Android 17 / HyperOS 4 aware), plus a 1-click rootless **China ROM FCM Notification Fix** (Doze whitelist, AppOps background/WakeLock allow, `ACTIVE` standby bucket, and direct phone Autostart launcher).
-  - **Custom ROM, Official TWRP / OrangeFox Auto-Finder & ADB Sideload:** Automatically find and download official **OrangeFox** (with automatic `recovery.img` extraction & MD5 check) or **TWRP** for your connected device, flash or safely temp-boot (`fastboot boot`), then sideload crDroid, LineageOS, GApps, or Magisk `.zip` packages with live progress or push directly to `/sdcard/`.
-  - **Official ROM Catalog & 8x Turbo Downloader:** Auto-match your connected device codename (ADB, Recovery, or Fastboot) to browse **Latest Releases** and the **Full Historical Archive** for HyperOS & MIUI, download via **8-connection parallel resume**, verify **MD5 integrity**, and extract `.tgz` archives with live `GB / MB/s` streaming progress.
-  - **Auto-Surfacing Qualcomm EDL (9008) & MediaTek (MTK):** Keeps the top bar clean during everyday Fastboot/ADB work and automatically reveals & opens the EDL or MTK workspace the instant a 9008 or VCOM/BROM device connects.
-  - **Romster Backup Hub:** 100% compatible with the **Romster Mobile** Android companion app — filtered `apps.json` export/compare, Split-APK pull & batch install, and encrypted `.romster` (PBKDF2-HMAC-SHA256 + AES-256-GCM + SHA-256) archive sync & verification.
-  - **USB Driver Manager & Up-to-Date Engine:** One-click signed driver installer for Google/Xiaomi Android WinUSB and Qualcomm 9008 (with native Windows 10/11 MTP/RNDIS detection), bundled **Google Platform-Tools 37.0.3 (`adb 1.0.41` & `fastboot`)**, and an **in-app GitHub Release Update Checker** with automatic SHA-256 verification.
-  - **Matte Architectural Slate UI & Optional Subtle Frosted Glass:** Handcrafted, zero-clutter Matte Slate Dark & Light themes with muted stone-grey active elevation, Xiaomi Orange accents, toggleable **Subtle Liquid Glass (Frosted Slate)** surface depth, cohesive matte safety controls, personalized greeting, Windows taskbar progress + sleep prevention, and `Ctrl+K` Command Palette.
-
----
-
-## 📦 Download & Installation
-
-Download **`RomsterFlash_Setup_v1.1.0.exe`** from **[Releases](../../releases/latest)** and run the Windows setup wizard:
-
-- Creates Start Menu & optional Desktop shortcuts and a clean Add/Remove Programs uninstaller.
-- Stores your downloaded/extracted ROMs and backups in `Documents\Romster Flash` (preserved across upgrades and uninstalls).
-
-### Requirements
-- Windows 10 or Windows 11 (64-bit)
-- **Microsoft Edge WebView2 Runtime** (pre-installed on Windows 11 and modern Windows 10)
-- **No external `.NET` runtime required** (fully self-contained)
-
----
-
-## ⚠️ About Windows SmartScreen
-
-Because Romster Flash is an independent free utility without a paid EV Code Signing certificate, Windows SmartScreen may show *"Windows protected your PC"* on first launch.
-
-- You can verify the integrity of your download against **`SHA256SUMS.txt`** and the public **[VirusTotal scan report (0/63 Clean)](https://www.virustotal.com/gui/file/667917e2a45c35eafbf3cb71407274c62c7633e726d3c418a4e43960767129d0)** on the Releases page:
+### Checksum & VirusTotal
+- Download **`RomsterFlash_Setup_v1.1.1.exe`** from **[Releases](../../releases/latest)** and verify against **`SHA256SUMS.txt`**:
   ```powershell
-  Get-FileHash .\RomsterFlash_Setup_v1.1.0.exe -Algorithm SHA256
+  Get-FileHash .\RomsterFlash_Setup_v1.1.1.exe -Algorithm SHA256
   ```
-- Click **More info → Run anyway** to proceed.
+- **VirusTotal (`2026-12-17`, 0/58 Clean):** [View public scan report (`45d8fe16...5ec6f045`)](https://www.virustotal.com/gui/file/45d8fe1688dc932bbecaecad60023a5c894df7e12ff4e5d821cb8efa5ec6f045)
+- **Windows SmartScreen:** Because Romster Flash is an independent free utility without a paid EV Code Signing certificate, Windows may show *"Windows protected your PC"*. After verifying the SHA-256 hash above, click **More info → Run anyway**.
+
+### Important Limitations (What Is NOT Guaranteed)
+- **MD5:** Checks for corrupted downloads only — does not cryptographically authenticate a mirror.
+- **SHA-256 (`SHA256SUMS.txt`):** Confirms the binary matches this release's checksum — does not replace Windows EV code signing.
+- **Anti-Rollback (ARB) Guard:** Blocks flashing when `device anti > ROM anti` and warns when ARB cannot be read, but cannot override modified bootloaders reporting inaccurate `getvar anti` values.
+- See **[docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)** for interrupted flash recovery and required log details.
 
 ---
 
-## 🛡️ Safety & Scope Notice
+## 📦 Requirements
 
-- Romster Flash is strictly for **official and legitimate** ROM flashing, recovery, and backup workflows. It does **not** include IMEI/MEID modification, FRP/Mi Account bypass, or unauthorized server unlock tools.
-- When flashing official Fastboot ROMs, always use **`Clean All`** unless you are certain the ROM region matches your device's original hardware region (`Clean All & Lock` on a cross-region ROM can brick the device).
+- Windows 10 or Windows 11 (64-bit)
+- **Microsoft Edge WebView2 Runtime** (pre-installed on Windows 11 and updated Windows 10)
+- No external `.NET` installation required (self-contained `.NET 10`)
+
+---
+
+## 📄 License & Third-Party Components
+
+- **Romster Flash:** **Closed-Source Freeware — All Rights Reserved.** Compiled Windows installers are distributed free of charge via GitHub Releases; source code is not publicly licensed for redistribution or modification.
+- **Scope Notice:** Strictly for legitimate flashing, diagnostics, and backup workflows. Does **not** include IMEI/MEID writing, FRP/Mi Account bypass, or unauthorized EDL/MTK auth bypasses.
+
+### Bundled Third-Party Components (`Tools/` & Runtime)
+| Component | Usage | License / Origin |
+| :--- | :--- | :--- |
+| **Google Android Platform-Tools 37.0.3** (`adb`, `fastboot`, `make_f2fs`, `mke2fs`) | ADB & Fastboot operations | Apache License 2.0 (Google / AOSP) |
+| **.NET 10 Runtime** (self-contained) | Application runtime | MIT License (Microsoft) |
+| **Microsoft Edge WebView2 SDK** | Embedded desktop UI host | Microsoft Software License |
+| **Qualcomm Tools** (`QSaharaServer.exe`, `fh_loader.exe`, `lsusb.exe`) | Experimental EDL (9008) flashing | Proprietary (Qualcomm / Xiaomi MiFlash distribution) |
+| **MediaTek SP Download Tool & DA files** (`SP_download_tool.exe`) | Experimental MTK flashing | Proprietary (MediaTek / Xiaomi MiFlash distribution) |
+| **USB Drivers** (Google WinUSB, Qualcomm QDLoader, Microsoft MTP/RNDIS, Nvidia) | Optional USB driver installation | Vendor-signed proprietary / Apache-2.0 (`NOTICE.txt` included) |
+
+> *Disclaimer: Romster Flash is an independent community project and is not affiliated with, endorsed by, or sponsored by Xiaomi Inc., Qualcomm, or MediaTek.*
