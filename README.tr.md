@@ -22,7 +22,7 @@
 
 ## 🚀 Hızlı Başlangıç
 
-1. **[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.1.2.exe`** dosyasını indirin ve `SHA256SUMS.txt` ile doğrulayın.
+1. **[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.1.3.exe`** dosyasını indirin ve `SHA256SUMS.txt` ile doğrulayın.
 2. Windows kurulum sihirbazını çalıştırın *(flaş araçları `Tools/` içinde yerleşik gelir; indirilen ROM'lar ve yedekler `Belgeler\Romster Flash` klasöründe saklanır)*.
 3. Telefonunuzu USB ile bağlayın (Fastboot takılırsa anakart arka USB 2.0 portunu tercih edin); gerekirse **Sürücüler** sekmesinden WinUSB sürücüsünü kurun.
 4. **Başlangıç Sihirbazı** (veya **Fastboot & ROM İndir**) üzerinden cihazınıza uygun Fastboot ROM'u indirin/seçin, flaş öncesi güvenlik kontrollerini (codename, ARB, bootloader kilidi, bölge) gözden geçirip **`Clean All`** ile yüklemeyi başlatın.
@@ -32,10 +32,10 @@
 ## ✨ Neden Romster Flash?
 
 - **🛡️ Backend & Flaş Öncesi Güvenlik Kalkanları:** Pazarlama adına değil kesin donanım codename eşleşmesine bakar; kesin **Anti-Rollback (ARB)** ihlallerini (`cihaz > ROM`) tüm modlarda engeller; codename doğrulanamıyorsa veya CN→Global çapraz bölgeyse **`Clean All & Lock`** işlemini bloke eder ve Çin (`_cn_`) ROM farklarını açıkça uyarır.
-- **⚡ Resmi ROM Kataloğu & Xiaomi.eu Stüdyosu:** Son sürümler ve eski sürüm arşivinde arama, 8 bağlantılı devam ettirilebilir indirme (`Duraklat` / `Devam Et` / `İptal Et`), MD5 kontrolü, canlı ilerlemeli `.tgz`/`.zip` çıkarma ve diskteki İndirilmiş / Çıkarılmış / Yarım ROM'ları otomatik algılama.
-- **🔧 Başlangıç Sihirbazı + Uzman Stüdyosu:** Yeni başlayanlar için kilitleme seçeneğini gizleyen 3 adımlı akış ile Uzman araçları bir arada: Tekil İmaj & A/B Kuyruğu, Custom ROM / Resmi TWRP & OrangeFox Bulucu + ADB Sideload, Cihaz Araçları (slot/komut onaylı), uyku engelleme ve görev çubuğu ilerlemesi.
-- **📡 Modem Teşhis, Modem Onar & Şifreli Kritik Bölüm Yedeği:** Kesinlikle salt okunur Baseband/IMEI/modem bölümü teşhisi, veri silmeden modem flaşlama yardımcısı ve Uzman Modu'na özel AES-256-GCM şifreli kritik bölüm yedekleme/geri yükleme *(yalnızca TWRP/OrangeFox Recovery ADB veya rootlu ADB — aynı cihaz parmak izi doğrulamalı)*.
-- **🔒 Gizlilik Maskeli Loglar & Uygulama İçi Güncelleyici:** Kopyalanan/kaydedilen loglar ve `getvar all` çıktılarında seri no, IMEI/MEID, token ve MAC adreslerini otomatik maskeler; gömülü Google Platform-Tools 37.0.3 içerir ve GitHub güncellemelerini `SHA256SUMS.txt` ile doğrular.
+- **⚡ Resmi ROM Kataloğu & Xiaomi.eu Stüdyosu:** Son sürümler ve eski sürüm arşivinde arama, 8 bağlantılı devam ettirilebilir indirme (`Duraklat` / `Devam Et` / `İptal Et`), direkt URL kopyalama veya **IDM** / tarayıcıya gönderme, MD5 kontrolü, canlı ilerlemeli `.tgz`/`.zip` çıkarma ve diskteki İndirilmiş / Çıkarılmış / Yarım ROM'ları otomatik algılama.
+- **🔧 Başlangıç Sihirbazı, Akıllı USB Teşhis & Dokunmatik Mod:** Yeni başlayanlar için kilitleme seçeneğini gizleyen 3 adımlı akış ile Uzman araçları (Tekil İmaj & A/B Kuyruğu, Resmi TWRP/OrangeFox Bulucu + ADB Sideload, Cihaz Araçları), otomatik USB/sürücü/soft-brick teşhis şeridi (sürücüsüz Fastboot/EDL/MTK, 900E, çift slot unbootable, USB döngüsü) ve pinch-zoom kilitli **Windows Dokunmatik Ekran Modu** (`Otomatik` / `Açık` / `Kapalı`).
+- **📡 Modem Teşhis, Modem Onar & Şifreli Kritik Bölüm Yedeği:** Kesinlikle salt okunur Baseband/IMEI/slot/modem bölümü teşhisi, veri silmeden modem flaşlama yardımcısı ve Uzman Modu'na özel AES-256-GCM şifreli kritik bölüm yedekleme/geri yükleme *(yalnızca TWRP/OrangeFox Recovery ADB veya rootlu ADB — aynı cihaz parmak izi doğrulamalı)*.
+- **🔒 Gizlilik Maskeli Loglar & Uygulama İçi Güncelleyici:** Kopyalanan/kaydedilen loglar ve `getvar all` çıktılarında seri no, IMEI/MEID, token ve MAC adreslerini otomatik maskeler; gömülü Google Platform-Tools 37.0.3 içerir; GitHub güncellemelerini `SHA256SUMS.txt` ile doğrular ve Ayarlar'da çalışan EXE için canlı SHA-256 + VirusTotal doğrulama bağlantısı sunar.
 
 👉 Tüm modüllerin ayrıntıları için **[docs/FEATURES.md](docs/FEATURES.md)**, yarıda kalan flaş kurtarma, EDL/MTK sınırları ve hata bildirimi logları için **[docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)** belgelerine bakın.
 
@@ -85,11 +85,11 @@ Yalnızca **gerçek cihaz üzerinde bizzat doğrulanmış** modeller ve özellik
 ## ⚠️ Doğrulama, Sınırlar & SmartScreen
 
 ### SHA-256 & VirusTotal
-- **[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.1.2.exe`** dosyasını indirip **`SHA256SUMS.txt`** ile doğrulayın:
+- **[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.1.3.exe`** dosyasını indirip **`SHA256SUMS.txt`** ile doğrulayın:
   ```powershell
-  Get-FileHash .\RomsterFlash_Setup_v1.1.2.exe -Algorithm SHA256
+  Get-FileHash .\RomsterFlash_Setup_v1.1.3.exe -Algorithm SHA256
   ```
-- **VirusTotal (`2026-12-18`, 0/62 Temiz):** [Herkese açık tarama raporunu görüntüle (`45491f21...51b79acd`)](https://www.virustotal.com/gui/file/45491f21c98a26d43cf571f25b2c760c4b7b78dfaa34e97028c8572251b79acd)
+- **VirusTotal (`2026-12-18`, 0/64 Temiz):** [Herkese açık tarama raporunu görüntüle (`6f35bc65...f6564d0f2`)](https://www.virustotal.com/gui/file/6f35bc65c2d0e50149887d762a71e015902b7b0eddf4d779e2e6508f6564d0f2)
 - **Windows SmartScreen:** Ücretli EV Code Signing sertifikası bulunmadığından Windows ilk açılışta *"Windows bilgisayarınızı korudu"* uyarısı gösterebilir. Yukarıdaki SHA-256 özetini doğruladıktan sonra **Ek bilgi → Yine de çalıştır** seçeneğini kullanın.
 
 ### Önemli Sınırlar (Neyi Garanti Etmez?)

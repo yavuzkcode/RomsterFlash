@@ -22,7 +22,7 @@
 
 ## 🚀 Quick Start
 
-1. Download **`RomsterFlash_Setup_v1.1.2.exe`** from **[Releases](../../releases/latest)** and verify its SHA-256 checksum.
+1. Download **`RomsterFlash_Setup_v1.1.3.exe`** from **[Releases](../../releases/latest)** and verify its SHA-256 checksum.
 2. Run the Windows installer (bundled flashing tools live in `Tools/`; downloaded ROMs & backups stay in `Documents\Romster Flash`).
 3. Connect your Xiaomi device via USB (use a rear USB 2.0 port if Fastboot stalls) and install missing WinUSB drivers from the **Drivers** tab if needed.
 4. In **Guided Wizard** (or **Fastboot & ROM Downloads**), download or select a matching Fastboot ROM, review the Pre-Flight safety checks (codename, ARB, bootloader status, region), and start flashing with **`Clean All`** (keep bootloader unlocked unless region-matched).
@@ -32,10 +32,10 @@
 ## ✨ Why Romster Flash?
 
 - **🛡️ Backend & Pre-Flight Safety Guards:** Enforces exact hardware codename verification (never marketing name), hard-blocks definite **Anti-Rollback (ARB)** violations (`device > ROM`) in all modes, blocks **`Clean All & Lock`** on mismatched/unverified codenames or CN-to-Global cross-region installs, and flags China (`_cn_`) ROM differences before flashing.
-- **⚡ Official ROM Catalog & Xiaomi.eu Studio:** Browse Latest Releases and Historical Archives, download with 8-connection resumable transfer (`Pause` / `Resume` / `Cancel`), verify MD5, extract `.tgz`/`.zip` archives with live progress, and detect local Downloaded / Extracted / Partial ROMs automatically.
-- **🔧 Guided Wizard + Expert Workbench:** Beginner-friendly 3-step Fastboot flow alongside Expert tools: Single Image & A/B Queue, Custom ROM / Official TWRP & OrangeFox Auto-Finder + ADB Sideload, Device Toolbox (with slot/command confirmations), and Windows sleep prevention + taskbar progress.
-- **📡 Modem Diagnostics, Modem Rescue & Encrypted Critical Backups:** Strictly read-only Baseband/IMEI/modem partition diagnostics, targeted Modem Rescue without wiping user data, and Expert-mode AES-256-GCM encrypted critical partition backup/restore (TWRP/OrangeFox Recovery ADB or rooted ADB only, same-device fingerprint verified).
-- **🔒 Privacy-First Logs & In-App Updater:** Automatically masks serial numbers, IMEI/MEID, tokens, and MAC addresses when copying or exporting logs / `getvar all`, includes bundled Google Platform-Tools 37.0.3, and verifies GitHub app updates via `SHA256SUMS.txt`.
+- **⚡ Official ROM Catalog & Xiaomi.eu Studio:** Browse Latest Releases and Historical Archives, download with 8-connection resumable transfer (`Pause` / `Resume` / `Cancel`), copy direct URLs or send to **IDM** / browser, verify MD5, extract `.tgz`/`.zip` archives with live progress, and detect local Downloaded / Extracted / Partial ROMs automatically.
+- **🔧 Guided Wizard, Smart USB Diagnostics & Touch UI:** Beginner-friendly 3-step Fastboot flow alongside Expert tools (Single Image & A/B Queue, Official TWRP/OrangeFox Auto-Finder + ADB Sideload, Device Toolbox), automatic USB/driver/soft-brick diagnostic banner (driverless Fastboot/EDL/MTK, 900E, unbootable A/B slots, USB bootloop), and **Windows Touch-Screen Mode** (`Auto` / `On` / `Off`) with pinch-zoom lock.
+- **📡 Modem Diagnostics, Modem Rescue & Encrypted Critical Backups:** Strictly read-only Baseband/IMEI/slot/modem partition diagnostics, targeted Modem Rescue without wiping user data, and Expert-mode AES-256-GCM encrypted critical partition backup/restore (TWRP/OrangeFox Recovery ADB or rooted ADB only, same-device fingerprint verified).
+- **🔒 Privacy-First Logs & In-App Updater:** Automatically masks serial numbers, IMEI/MEID, tokens, and MAC addresses when copying or exporting logs / `getvar all`, includes bundled Google Platform-Tools 37.0.3, verifies GitHub app updates via `SHA256SUMS.txt`, and displays live executable SHA-256 + VirusTotal lookup in Settings.
 
 👉 For full module documentation, see **[docs/FEATURES.md](docs/FEATURES.md)**. For recovery steps, EDL/MTK limits, and log reporting, see **[docs/TROUBLESHOOTING.md](docs/TROUBLESHOOTING.md)**.
 
@@ -85,11 +85,11 @@ Only devices and features **personally verified on physical hardware** are marke
 ## ⚠️ Verification, Limitations & SmartScreen
 
 ### Checksum & VirusTotal
-- Download **`RomsterFlash_Setup_v1.1.2.exe`** from **[Releases](../../releases/latest)** and verify against **`SHA256SUMS.txt`**:
+- Download **`RomsterFlash_Setup_v1.1.3.exe`** from **[Releases](../../releases/latest)** and verify against **`SHA256SUMS.txt`**:
   ```powershell
-  Get-FileHash .\RomsterFlash_Setup_v1.1.2.exe -Algorithm SHA256
+  Get-FileHash .\RomsterFlash_Setup_v1.1.3.exe -Algorithm SHA256
   ```
-- **VirusTotal (`2026-12-18`, 0/62 Clean):** [View public scan report (`45491f21...51b79acd`)](https://www.virustotal.com/gui/file/45491f21c98a26d43cf571f25b2c760c4b7b78dfaa34e97028c8572251b79acd)
+- **VirusTotal (`2026-12-18`, 0/64 Clean):** [View public scan report (`6f35bc65...f6564d0f2`)](https://www.virustotal.com/gui/file/6f35bc65c2d0e50149887d762a71e015902b7b0eddf4d779e2e6508f6564d0f2)
 - **Windows SmartScreen:** Because Romster Flash is an independent free utility without a paid EV Code Signing certificate, Windows may show *"Windows protected your PC"*. After verifying the SHA-256 hash above, click **More info → Run anyway**.
 
 ### Important Limitations (What Is NOT Guaranteed)
