@@ -1,12 +1,12 @@
 # ⚡ Romster Flash
 
 <p align="center">
-  <strong>🇬🇧 English</strong> &nbsp;|&nbsp; <a href="README.tr.md">🇹🇷 Türkçe</a>
+  <strong>🇬🇧 English</strong> &nbsp;|&nbsp; <a href="README.tr.md">🇹🇷 Türkçe</a> &nbsp;|&nbsp; <a href="README.zh-CN.md">🇨🇳 简体中文</a>
 </p>
 
 **A modern Windows 10/11 desktop ROM flashing studio for Xiaomi (HyperOS / MIUI / Xiaomi.eu), with experimental Qualcomm EDL & MediaTek support.**
 
-> **English & Türkçe** | Windows 10 / 11 (x64) | Self-Contained (.NET 10 bundled) | Matte Architectural Slate UI (Dark & Light)
+> **English / Türkçe / 简体中文** | Windows 10 / 11 (x64) | Self-Contained (.NET 10 bundled) | Matte Architectural Slate UI (Dark & Light)
 
 <p align="center">
   <img src="docs/screenshot-catalog.jpg" alt="Romster Flash v1.1.0 — Official Xiaomi / HyperOS ROM Catalog" width="880" />
@@ -22,7 +22,7 @@
 
 ## 🚀 Quick Start
 
-1. Download **`RomsterFlash_Setup_v1.1.4.exe`** from **[Releases](../../releases/latest)** and verify its SHA-256 checksum.
+1. Download **`RomsterFlash_Setup_v1.1.5.exe`** from **[Releases](../../releases/latest)** and verify its SHA-256 checksum.
 2. Run the Windows installer (bundled flashing tools live in `Tools/`; downloaded ROMs & backups stay in `Documents\Romster Flash`).
 3. Connect your Xiaomi device via USB (use a rear USB 2.0 port if Fastboot stalls) and install missing WinUSB drivers from the **Drivers** tab if needed.
 4. In **Guided Wizard** (or **Fastboot & ROM Downloads**), download or select a matching Fastboot ROM, review the Pre-Flight safety checks (codename, ARB, bootloader status, region), and start flashing with **`Clean All`** (keep bootloader unlocked unless region-matched).
@@ -85,11 +85,11 @@ Only devices and features **personally verified on physical hardware** are marke
 ## ⚠️ Verification, Limitations & SmartScreen
 
 ### Checksum & VirusTotal
-- Download **`RomsterFlash_Setup_v1.1.4.exe`** from **[Releases](../../releases/latest)** and verify against **`SHA256SUMS.txt`**:
+- Download **`RomsterFlash_Setup_v1.1.5.exe`** from **[Releases](../../releases/latest)** and verify against **`SHA256SUMS.txt`**:
   ```powershell
-  Get-FileHash .\RomsterFlash_Setup_v1.1.4.exe -Algorithm SHA256
+  Get-FileHash .\RomsterFlash_Setup_v1.1.5.exe -Algorithm SHA256
   ```
-- **VirusTotal (`2026-12-18`, 0/64 Clean):** [View public scan report (`15e07b66...609a64b`)](https://www.virustotal.com/gui/file/15e07b66efbaf107ec33bcbf8fb94adc6a14bcee79e084b1e5db159c0609a64b)
+- **VirusTotal (`2026-12-18`, 0/63 Clean):** [View public scan report (`c37bb347...0d797da9`)](https://www.virustotal.com/gui/file/c37bb3470018ed1ffea5b4cd7a57facb21061337c0563a1ab60419530d797da9)
 - **Windows SmartScreen:** Because Romster Flash is an independent free utility without a paid EV Code Signing certificate, Windows may show *"Windows protected your PC"*. After verifying the SHA-256 hash above, click **More info → Run anyway**.
 
 ### Important Limitations (What Is NOT Guaranteed)
