@@ -22,7 +22,7 @@
 
 ## 🚀 Hızlı Başlangıç
 
-1. **[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.1.3.exe`** dosyasını indirin ve `SHA256SUMS.txt` ile doğrulayın.
+1. **[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.1.4.exe`** dosyasını indirin ve `SHA256SUMS.txt` ile doğrulayın.
 2. Windows kurulum sihirbazını çalıştırın *(flaş araçları `Tools/` içinde yerleşik gelir; indirilen ROM'lar ve yedekler `Belgeler\Romster Flash` klasöründe saklanır)*.
 3. Telefonunuzu USB ile bağlayın (Fastboot takılırsa anakart arka USB 2.0 portunu tercih edin); gerekirse **Sürücüler** sekmesinden WinUSB sürücüsünü kurun.
 4. **Başlangıç Sihirbazı** (veya **Fastboot & ROM İndir**) üzerinden cihazınıza uygun Fastboot ROM'u indirin/seçin, flaş öncesi güvenlik kontrollerini (codename, ARB, bootloader kilidi, bölge) gözden geçirip **`Clean All`** ile yüklemeyi başlatın.
@@ -85,11 +85,11 @@ Yalnızca **gerçek cihaz üzerinde bizzat doğrulanmış** modeller ve özellik
 ## ⚠️ Doğrulama, Sınırlar & SmartScreen
 
 ### SHA-256 & VirusTotal
-- **[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.1.3.exe`** dosyasını indirip **`SHA256SUMS.txt`** ile doğrulayın:
+- **[Releases](../../releases/latest)** sayfasından **`RomsterFlash_Setup_v1.1.4.exe`** dosyasını indirip **`SHA256SUMS.txt`** ile doğrulayın:
   ```powershell
-  Get-FileHash .\RomsterFlash_Setup_v1.1.3.exe -Algorithm SHA256
+  Get-FileHash .\RomsterFlash_Setup_v1.1.4.exe -Algorithm SHA256
   ```
-- **VirusTotal (`2026-12-18`, 0/64 Temiz):** [Herkese açık tarama raporunu görüntüle (`6f35bc65...f6564d0f2`)](https://www.virustotal.com/gui/file/6f35bc65c2d0e50149887d762a71e015902b7b0eddf4d779e2e6508f6564d0f2)
+- **VirusTotal (`2026-12-18`, 0/64 Temiz):** [Herkese açık tarama raporunu görüntüle (`15e07b66...609a64b`)](https://www.virustotal.com/gui/file/15e07b66efbaf107ec33bcbf8fb94adc6a14bcee79e084b1e5db159c0609a64b)
 - **Windows SmartScreen:** Ücretli EV Code Signing sertifikası bulunmadığından Windows ilk açılışta *"Windows bilgisayarınızı korudu"* uyarısı gösterebilir. Yukarıdaki SHA-256 özetini doğruladıktan sonra **Ek bilgi → Yine de çalıştır** seçeneğini kullanın.
 
 ### Önemli Sınırlar (Neyi Garanti Etmez?)

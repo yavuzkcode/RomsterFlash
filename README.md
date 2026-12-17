@@ -22,7 +22,7 @@
 
 ## 🚀 Quick Start
 
-1. Download **`RomsterFlash_Setup_v1.1.3.exe`** from **[Releases](../../releases/latest)** and verify its SHA-256 checksum.
+1. Download **`RomsterFlash_Setup_v1.1.4.exe`** from **[Releases](../../releases/latest)** and verify its SHA-256 checksum.
 2. Run the Windows installer (bundled flashing tools live in `Tools/`; downloaded ROMs & backups stay in `Documents\Romster Flash`).
 3. Connect your Xiaomi device via USB (use a rear USB 2.0 port if Fastboot stalls) and install missing WinUSB drivers from the **Drivers** tab if needed.
 4. In **Guided Wizard** (or **Fastboot & ROM Downloads**), download or select a matching Fastboot ROM, review the Pre-Flight safety checks (codename, ARB, bootloader status, region), and start flashing with **`Clean All`** (keep bootloader unlocked unless region-matched).
@@ -85,11 +85,11 @@ Only devices and features **personally verified on physical hardware** are marke
 ## ⚠️ Verification, Limitations & SmartScreen
 
 ### Checksum & VirusTotal
-- Download **`RomsterFlash_Setup_v1.1.3.exe`** from **[Releases](../../releases/latest)** and verify against **`SHA256SUMS.txt`**:
+- Download **`RomsterFlash_Setup_v1.1.4.exe`** from **[Releases](../../releases/latest)** and verify against **`SHA256SUMS.txt`**:
   ```powershell
-  Get-FileHash .\RomsterFlash_Setup_v1.1.3.exe -Algorithm SHA256
+  Get-FileHash .\RomsterFlash_Setup_v1.1.4.exe -Algorithm SHA256
   ```
-- **VirusTotal (`2026-12-18`, 0/64 Clean):** [View public scan report (`6f35bc65...f6564d0f2`)](https://www.virustotal.com/gui/file/6f35bc65c2d0e50149887d762a71e015902b7b0eddf4d779e2e6508f6564d0f2)
+- **VirusTotal (`2026-12-18`, 0/64 Clean):** [View public scan report (`15e07b66...609a64b`)](https://www.virustotal.com/gui/file/15e07b66efbaf107ec33bcbf8fb94adc6a14bcee79e084b1e5db159c0609a64b)
 - **Windows SmartScreen:** Because Romster Flash is an independent free utility without a paid EV Code Signing certificate, Windows may show *"Windows protected your PC"*. After verifying the SHA-256 hash above, click **More info → Run anyway**.
 
 ### Important Limitations (What Is NOT Guaranteed)
