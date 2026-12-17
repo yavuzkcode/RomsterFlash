@@ -89,7 +89,7 @@ Only devices and features **personally verified on physical hardware** are marke
   ```powershell
   Get-FileHash .\RomsterFlash_Setup_v1.1.1.exe -Algorithm SHA256
   ```
-- **VirusTotal (`2026-12-17`, 0/58 Clean):** [View public scan report (`45d8fe16...5ec6f045`)](https://www.virustotal.com/gui/file/45d8fe1688dc932bbecaecad60023a5c894df7e12ff4e5d821cb8efa5ec6f045)
+- **VirusTotal (`2026-12-17`, 0/63 Clean):** [View public scan report (`773df7dc...6c936af9`)](https://www.virustotal.com/gui/file/773df7dcf32c563192ee8660e26526ca513d0035acbd82038cff17016c936af9)
 - **Windows SmartScreen:** Because Romster Flash is an independent free utility without a paid EV Code Signing certificate, Windows may show *"Windows protected your PC"*. After verifying the SHA-256 hash above, click **More info → Run anyway**.
 
 ### Important Limitations (What Is NOT Guaranteed)
@@ -121,6 +121,7 @@ Only devices and features **personally verified on physical hardware** are marke
 | **Microsoft Edge WebView2 SDK** | Embedded desktop UI host | Microsoft Software License |
 | **Qualcomm Tools** (`QSaharaServer.exe`, `fh_loader.exe`, `lsusb.exe`) | Experimental EDL (9008) flashing | Proprietary (Qualcomm / Xiaomi MiFlash distribution) |
 | **MediaTek SP Download Tool & DA files** (`SP_download_tool.exe`) | Experimental MTK flashing | Proprietary (MediaTek / Xiaomi MiFlash distribution) |
+| **IBM Plex Sans & IBM Plex Mono** (`.woff2`) | Bundled offline UI typography | SIL Open Font License 1.1 (IBM) |
 | **USB Drivers** (Google WinUSB, Qualcomm QDLoader, Microsoft MTP/RNDIS, Nvidia) | Optional USB driver installation | Vendor-signed proprietary / Apache-2.0 (`NOTICE.txt` included) |
 
 > *Disclaimer: Romster Flash is an independent community project and is not affiliated with, endorsed by, or sponsored by Xiaomi Inc., Qualcomm, or MediaTek.*

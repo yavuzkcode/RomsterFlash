@@ -89,7 +89,7 @@ Yalnızca **gerçek cihaz üzerinde bizzat doğrulanmış** modeller ve özellik
   ```powershell
   Get-FileHash .\RomsterFlash_Setup_v1.1.1.exe -Algorithm SHA256
   ```
-- **VirusTotal (`2026-12-17`, 0/58 Temiz):** [Herkese açık tarama raporunu görüntüle (`45d8fe16...5ec6f045`)](https://www.virustotal.com/gui/file/45d8fe1688dc932bbecaecad60023a5c894df7e12ff4e5d821cb8efa5ec6f045)
+- **VirusTotal (`2026-12-17`, 0/63 Temiz):** [Herkese açık tarama raporunu görüntüle (`773df7dc...6c936af9`)](https://www.virustotal.com/gui/file/773df7dcf32c563192ee8660e26526ca513d0035acbd82038cff17016c936af9)
 - **Windows SmartScreen:** Ücretli EV Code Signing sertifikası bulunmadığından Windows ilk açılışta *"Windows bilgisayarınızı korudu"* uyarısı gösterebilir. Yukarıdaki SHA-256 özetini doğruladıktan sonra **Ek bilgi → Yine de çalıştır** seçeneğini kullanın.
 
 ### Önemli Sınırlar (Neyi Garanti Etmez?)
@@ -121,6 +121,7 @@ Yalnızca **gerçek cihaz üzerinde bizzat doğrulanmış** modeller ve özellik
 | **Microsoft Edge WebView2 SDK** | Masaüstü arayüz motoru | Microsoft Software License |
 | **Qualcomm Araçları** (`QSaharaServer.exe`, `fh_loader.exe`, `lsusb.exe`) | Deneysel EDL (9008) flaşlama | Tescilli / Proprietary (Qualcomm / Xiaomi MiFlash paketi) |
 | **MediaTek SP Download Tool & DA** (`SP_download_tool.exe`) | Deneysel MTK flaşlama | Tescilli / Proprietary (MediaTek / Xiaomi MiFlash paketi) |
+| **IBM Plex Sans & IBM Plex Mono** (`.woff2`) | Gömülü offline arayüz tipografisi | SIL Open Font License 1.1 (IBM) |
 | **USB Sürücüleri** (Google WinUSB, Qualcomm QDLoader, Microsoft MTP/RNDIS, Nvidia) | Opsiyonel USB sürücü kurulumu | Üretici imzalı tescilli / Apache-2.0 (`NOTICE.txt` dahil) |
 
 > *Yasal Not: Romster Flash bağımsız bir topluluk projesidir; Xiaomi Inc., Qualcomm veya MediaTek ile resmi bir bağlantısı, ortaklığı ya da sponsorluğu yoktur.*
